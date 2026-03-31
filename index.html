@@ -1,0 +1,2251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Streetwear Designed to Last | Sustainable Fashion India | REWEAVE</title>
+<meta name="description" content="Design-led streetwear from India made with recycled rPET fabrics. Minimal, fashion-forward silhouettes built for everyday wear. Shop the SS26 collection."/>
+<meta name="keywords" content="streetwear India, contemporary streetwear brand India, fashion-forward clothing India, modern streetwear label, designer streetwear India, minimal streetwear aesthetic, sustainable fashion India, eco-friendly streetwear India, recycled fabric clothing, rPET clothing India, conscious clothing brand India, ethical fashion India"/>
+<meta name="author" content="REWEAVE"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:title" content="REWEAVE — Streetwear Designed to Last | Sustainable Fashion India"/>
+<meta property="og:description" content="Design-led streetwear from Mumbai. Made with recycled rPET fabrics, worn everywhere. Shop the SS26 collection."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=1200&q=80&auto=format&fit=crop"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="REWEAVE — Streetwear Designed to Last"/>
+<meta name="twitter:description" content="Design-led streetwear from Mumbai. Made with recycled rPET fabrics, worn everywhere."/>
+<link rel="canonical" href="https://reweave.in"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel='stylesheet' href='./style.css'>
+
+<style>
+:root{
+  --ink:#1a1917;
+  --ink2:#2c2a27;
+  --cream:#f5f0e8;
+  --cream2:#ede8df;
+  --card:#faf7f2;
+  --muted:#8c8882;
+  --muted2:#b4b0aa;
+  --orange:#c96a2a;
+  --orange-l:#e07d3a;
+  --orange-pale:#f5d8c0;
+  --sage:#4a6840;
+  --sage-l:#6a8a60;
+  --sage-pale:#c0d0b8;
+  --sand:#b89e7a;
+  --sand-l:#d4c4a4;
+  --border:rgba(26,25,23,0.07);
+  --border2:rgba(26,25,23,0.13);
+  --F:'Syne',sans-serif;
+  --B:'DM Sans',sans-serif;
+  --M:'DM Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);color:var(--ink);font-family:var(--B);overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+img{display:block;}
+button,a{cursor:pointer;}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-thumb{background:var(--muted2);}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 52px;height:68px;
+  background:rgba(255,255,255,0.9);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--border);
+  transition:height .3s;
+}
+.nav-logo{
+  font-family:var(--F);font-size:18px;font-weight:700;
+  letter-spacing:12px;color:#000;text-transform:uppercase;
+  cursor:pointer;text-decoration:none;
+  position:relative;z-index:1001;
+}
+.nav-links{display:flex;gap:40px;list-style:none;}
+.nav-links a{
+  color:#111;text-decoration:none;font-size:11px;
+  letter-spacing:2.5px;text-transform:uppercase;font-weight:600;
+  font-family:var(--B);transition:color .2s;
+}
+.nav-links a:hover{color:var(--ink);}
+.nav-right{display:flex;align-items:center;gap:4px;}
+.nav-btn{
+  background:none;border:none;color:#111;
+  font-family:var(--B);font-size:11px;letter-spacing:1.5px;
+  text-transform:uppercase;padding:8px 14px;transition:color .2s;white-space:nowrap;
+}
+.nav-btn:hover{color:var(--ink);}
+.nav-btn.active{color:var(--ink);}
+.nav-cart-btn{
+  display:flex;align-items:center;gap:7px;
+  background:var(--ink);color:var(--cream);border:none;
+  padding:10px 20px;font-family:var(--B);font-size:11px;
+  letter-spacing:1.5px;text-transform:uppercase;
+  transition:background .25s;
+}
+.nav-cart-btn:hover{background:var(--orange);}
+.cart-ct{
+  background:var(--orange);color:#fff;border-radius:50%;
+  width:17px;height:17px;font-size:9px;font-weight:600;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.nav-user{font-size:10px;color:var(--sage);letter-spacing:1px;font-family:var(--M);padding:8px 12px;}
+
+/* ─── TICKER ─── */
+.ticker{
+  background:var(--ink);color:var(--cream);
+  padding:10px 0;overflow:hidden;white-space:nowrap;position:relative;z-index:1;
+}
+.ticker-track{display:inline-flex;animation:tick 36s linear infinite;}
+.ticker-item{font-family:var(--M);font-size:10px;letter-spacing:3px;text-transform:uppercase;padding:0 36px;opacity:.55;}
+.ticker-sep{opacity:.2;padding:0;}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ─── HERO ─── */
+.hero{
+  min-height:90vh;position:relative;
+  display:flex;align-items:center;justify-content:center;
+  padding:60px 72px 40px;
+}
+.hero-bg{position:absolute;inset:0;z-index:0;}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 18%;}
+.hero-overlay{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(to top,rgba(26,25,23,.92) 0%,rgba(26,25,23,.5) 42%,rgba(26,25,23,.15) 100%);
+}
+.hero-content{
+  position:relative;z-index:2;
+  padding:68px 0 0;
+  max-width:1100px;
+  width:90%;
+  text-align:center;
+}
+.hero-eyebrow{
+  font-family:var(--M);font-size:10px;letter-spacing:5px;
+  color:rgba(245,240,232,.5);text-transform:uppercase;
+  margin-bottom:22px;display:flex;align-items:center;justify-content:center;gap:14px;
+}
+.hero-eyebrow::before{
+  content:'';display:block;width:32px;height:1px;
+  background:var(--orange);flex-shrink:0;
+}
+.hero-title{
+  font-family:var(--F);
+  font-size:clamp(56px,8vw,110px);
+  line-height:1.05;font-weight:800;
+  letter-spacing:-2px;color:#fff;
+  margin-bottom:28px;text-transform:uppercase;
+  max-width:90%;
+  margin-left:auto;margin-right:auto;
+}
+.hero-title em{
+  font-style:normal;color:var(--orange);
+  display:block;padding-left:0;
+  text-align:center;
+}
+.hero-tagline{
+  font-family:var(--M);font-size:11px;
+  color:rgba(245,240,232,.5);letter-spacing:4px;
+  text-transform:uppercase;margin-bottom:36px;max-width:420px;
+  margin-left:auto;margin-right:auto;
+}
+.hero-actions{position:relative;z-index:3;display:flex;gap:16px;align-items:center;justify-content:center;margin-top:20px;}
+.hero .btn-ghost{
+  border-color:rgba(245,240,232,.3);color:rgba(245,240,232,.75);
+}
+.hero .btn-ghost:hover{border-color:var(--cream);color:var(--cream);background:transparent;}
+
+/* ─── MARQUEE BAND ─── */
+.marquee-band{
+  padding:38px 0;border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);overflow:hidden;
+  background:var(--card);
+}
+.marquee-inner{display:inline-flex;gap:64px;animation:marquee 24s linear infinite;white-space:nowrap;}
+.marquee-item{
+  font-family:var(--F);font-size:32px;font-weight:600;
+  color:var(--muted2);flex-shrink:0;text-transform:uppercase;letter-spacing:-0.5px;
+}
+.marquee-item b{font-weight:800;color:var(--ink);}
+@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ─── SECTIONS ─── */
+.section{padding:108px 52px;}
+.section-sm{padding:76px 52px;}
+.section-label{
+  font-family:var(--M);font-size:9px;letter-spacing:5px;
+  text-transform:uppercase;color:var(--orange);
+  margin-bottom:20px;display:flex;align-items:center;gap:14px;
+}
+.section-label::before{content:'';width:24px;height:1px;background:var(--orange);}
+.section-label::after{content:'';flex:1;height:1px;background:var(--border2);max-width:80px;}
+.section-h{
+  font-family:var(--F);
+  font-size:clamp(52px,6vw,84px);
+  font-weight:800;line-height:.88;
+  letter-spacing:-2px;margin-bottom:18px;text-transform:uppercase;
+}
+.section-h em{font-style:normal;color:var(--orange);}
+.section-sub{font-size:15px;color:var(--muted);line-height:1.9;font-weight:300;max-width:460px;}
+
+/* ─── PRODUCTS SECTION ─── */
+#products{background:var(--cream);}
+.products-top{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  margin-bottom:60px;flex-wrap:wrap;gap:24px;
+}
+.filter-row{display:flex;gap:4px;flex-wrap:wrap;}
+.ftab{
+  background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:9px 22px;font-size:10px;letter-spacing:2px;
+  text-transform:uppercase;transition:all .2s;font-family:var(--B);
+}
+.ftab.on,.ftab:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+
+/* horizontal scroll rows */
+.h-scroll-section{margin-bottom:72px;}
+.h-scroll-label{
+  font-family:var(--M);font-size:9px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--muted);margin-bottom:20px;display:flex;align-items:center;gap:12px;
+}
+.h-scroll-label::before{content:'';width:18px;height:1px;background:var(--muted);}
+.h-scroll-track{
+  display:flex;gap:20px;
+  overflow-x:auto;padding-bottom:8px;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+}
+.h-scroll-track::-webkit-scrollbar{height:2px;}
+.h-scroll-track::-webkit-scrollbar-thumb{background:var(--muted2);}
+.h-scroll-track .pcard{
+  flex-shrink:0;width:280px;
+  scroll-snap-align:start;
+}
+
+/* ─── ALL PRODUCTS GRID ─── */
+.all-products-section{margin-top:0;}
+.all-products-label{
+  font-family:var(--M);font-size:9px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--muted);margin-bottom:28px;display:flex;align-items:center;gap:12px;
+}
+.all-products-label::before{content:'';width:18px;height:1px;background:var(--muted);}
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+/* ─── PRODUCT CARDS ─── */
+.pcard{position:relative;cursor:pointer;background:var(--card);transition:none;}
+.pcard-img{aspect-ratio:3/4;overflow:hidden;position:relative;}
+.pcard-img img{
+  width:100%;height:100%;object-fit:cover;object-position:top;
+  transition:transform .75s cubic-bezier(.4,0,.2,1);
+}
+.pcard:hover .pcard-img img{transform:scale(1.05);}
+.pcard-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(26,25,23,.8) 0%,transparent 50%);
+  opacity:0;transition:opacity .35s;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:18px;
+}
+.pcard:hover .pcard-overlay{opacity:1;}
+.pcard-overlay-btns{display:flex;gap:6px;}
+.pcard-qv{
+  flex:1;background:var(--cream);color:var(--ink);border:none;
+  padding:10px;font-family:var(--B);font-size:10px;
+  letter-spacing:2px;text-transform:uppercase;font-weight:500;transition:background .2s;
+}
+.pcard-qv:hover{background:var(--orange-pale);}
+.pcard-wl{
+  width:38px;background:rgba(245,240,232,.12);border:1px solid rgba(245,240,232,.25);
+  color:var(--cream);display:flex;align-items:center;justify-content:center;
+  font-size:15px;transition:background .2s;
+}
+.pcard-wl:hover,.pcard-wl.on{background:rgba(201,106,42,.4);}
+.pcard-badge{
+  position:absolute;top:14px;left:14px;
+  background:var(--orange);color:#fff;font-size:9px;
+  letter-spacing:2px;text-transform:uppercase;padding:4px 10px;font-family:var(--M);
+}
+.pcard-info{padding:20px 20px 26px;}
+.pcard-name{font-family:var(--F);font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;letter-spacing:-.2px;}
+.pcard-vibe{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:10px;font-style:italic;font-family:var(--B);}
+.pcard-meta{display:flex;align-items:center;justify-content:space-between;}
+.pcard-price{font-family:var(--M);font-size:13px;color:var(--orange);}
+.pcard-type{font-size:10px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase;}
+
+/* ─── EDITORIAL SPLIT ─── */
+.editorial{display:grid;grid-template-columns:1fr 1fr;min-height:600px;background:var(--ink);}
+.editorial-img{overflow:hidden;position:relative;}
+.editorial-img img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.85;}
+.editorial-body{display:flex;flex-direction:column;justify-content:center;padding:88px 80px;color:var(--cream);}
+.editorial-body .section-label{color:var(--orange-pale);}
+.editorial-body .section-label::before{background:var(--orange-pale);}
+.editorial-body .section-label::after{background:rgba(245,240,232,.1);}
+.editorial-h{
+  font-family:var(--F);font-size:clamp(44px,4.5vw,68px);
+  font-weight:800;line-height:.88;margin-bottom:28px;
+  color:var(--cream);text-transform:uppercase;letter-spacing:-1.5px;
+}
+.editorial-h em{font-style:normal;color:var(--sage-pale);}
+.editorial-p{font-size:15px;color:rgba(245,240,232,.55);line-height:1.9;font-weight:300;margin-bottom:44px;max-width:400px;}
+
+/* ─── FULL-WIDTH EDITORIAL BREAK ─── */
+.editorial-break{position:relative;height:560px;overflow:hidden;}
+.editorial-break img{width:100%;height:100%;object-fit:cover;object-position:center 30%;}
+.editorial-break-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(26,25,23,.6) 0%,rgba(74,104,64,.08) 60%,transparent 100%);
+}
+.editorial-break-text{position:absolute;bottom:68px;left:72px;right:40%;}
+.editorial-break-eyebrow{
+  font-family:var(--M);font-size:9px;letter-spacing:5px;
+  text-transform:uppercase;color:rgba(245,240,232,.45);margin-bottom:16px;
+}
+.editorial-break-title{
+  font-family:var(--F);font-size:clamp(44px,5.5vw,76px);
+  font-weight:800;color:#fff;line-height:.88;letter-spacing:-2px;text-transform:uppercase;
+}
+.editorial-break-title em{font-style:normal;color:var(--orange);}
+
+/* ─── OUTFIT BUILDER ─── */
+#builder{background:var(--ink);color:var(--cream);}
+#builder .section-label{color:var(--orange-pale);}
+#builder .section-label::before{background:var(--orange-pale);}
+#builder .section-label::after{background:rgba(245,240,232,.08);}
+#builder .section-h{color:var(--cream);}
+#builder .section-sub{color:rgba(245,240,232,.45);}
+.builder-wrap{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px;margin-top:56px;}
+.builder-col{background:rgba(255,255,255,.03);border:1px solid rgba(245,240,232,.07);padding:28px;}
+.b-col-label{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange-pale);margin-bottom:20px;}
+.b-opts{display:flex;flex-direction:column;gap:8px;max-height:420px;overflow-y:auto;}
+.b-opts::-webkit-scrollbar{width:2px;}
+.b-opts::-webkit-scrollbar-thumb{background:rgba(245,240,232,.1);}
+.b-opt{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid rgba(245,240,232,.07);transition:all .2s;}
+.b-opt:hover,.b-opt.sel{border-color:var(--orange-pale);background:rgba(201,106,42,.07);}
+.b-opt.sel{border-left:2px solid var(--orange-pale);}
+.b-opt-img{width:44px;height:56px;object-fit:cover;object-position:top;flex-shrink:0;background:rgba(255,255,255,.05);}
+.b-opt-name{font-size:12px;font-weight:500;color:var(--cream);margin-bottom:3px;letter-spacing:.3px;}
+.b-opt-price{font-family:var(--M);font-size:12px;color:var(--orange-pale);}
+.b-preview{
+  border:1px solid rgba(245,240,232,.07);min-height:440px;
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;background:rgba(255,255,255,.02);
+  position:relative;overflow:hidden;
+}
+.b-preview-ph{text-align:center;padding:36px;}
+.b-preview-ph-text{font-family:var(--B);font-size:15px;font-weight:300;color:rgba(245,240,232,.18);}
+.b-outfit{display:flex;flex-direction:column;align-items:center;gap:6px;padding:24px;width:100%;}
+.b-piece{text-align:center;}
+.b-piece-label{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange-pale);margin-bottom:6px;}
+.b-piece img{width:110px;height:140px;object-fit:cover;object-position:top;margin:0 auto;}
+.b-piece-name{font-size:11px;color:rgba(245,240,232,.5);margin-top:6px;}
+.b-divider{width:1px;height:18px;background:rgba(245,240,232,.1);margin:2px auto;}
+.b-total-label{font-family:var(--M);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,.3);margin-top:14px;}
+.b-total{font-family:var(--F);font-size:40px;font-weight:800;color:var(--orange-pale);margin-top:4px;}
+.b-add-btn{
+  width:100%;background:var(--orange);color:#fff;border:none;
+  padding:16px;font-family:var(--B);font-size:11px;letter-spacing:2px;
+  text-transform:uppercase;font-weight:500;transition:background .2s;
+  margin-top:0;display:none;
+}
+.b-add-btn:hover{background:var(--orange-l);}
+
+/* ─── STATS ─── */
+.stats{
+  background:var(--card);border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  display:grid;grid-template-columns:repeat(3,1fr);
+}
+.stat{padding:72px 56px;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:12px;}
+.stat:last-child{border-right:none;}
+.stat-num{
+  font-family:var(--F);font-size:clamp(64px,7vw,96px);
+  font-weight:800;color:var(--ink);line-height:1;
+}
+.stat-unit{font-family:var(--M);font-size:10px;letter-spacing:3px;color:var(--orange);text-transform:uppercase;}
+.stat-desc{font-size:14px;color:var(--muted);line-height:1.8;max-width:240px;font-weight:300;}
+
+/* ─── TESTIMONIALS ─── */
+#testimonials{
+  background:linear-gradient(to bottom,var(--cream) 0%,var(--card) 100%);
+  padding:108px 52px;
+}
+#testimonials .section-label{color:var(--orange);}
+#testimonials .section-label::before{background:var(--orange);}
+.testimonial-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;}
+.tcard{
+  background:#fff;border:1px solid var(--border);
+  padding:36px 28px;position:relative;
+  transition:transform .35s,box-shadow .35s;
+}
+.tcard:hover{transform:translateY(-5px);box-shadow:0 16px 48px rgba(26,25,23,.07);}
+.tcard::before{
+  content:'\201C';font-family:var(--F);font-size:88px;font-weight:800;
+  color:var(--orange-pale);position:absolute;top:8px;left:18px;line-height:1;
+}
+.tcard-body{
+  font-family:var(--B);font-size:14px;font-weight:300;color:var(--ink);
+  line-height:1.75;margin-bottom:26px;padding-top:36px;position:relative;z-index:1;
+}
+.tcard-footer{display:flex;align-items:center;gap:12px;}
+.tcard-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--muted2);}
+.tcard-avatar-placeholder{
+  width:40px;height:40px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:600;color:#fff;flex-shrink:0;
+}
+.tcard-name{font-family:var(--F);font-size:14px;font-weight:700;color:var(--ink);margin-bottom:2px;}
+.tcard-meta{font-family:var(--M);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--orange);}
+.tcard-stars{display:flex;gap:2px;margin-bottom:10px;}
+.tcard-star{color:var(--orange);font-size:11px;}
+
+/* ─── ABOUT ─── */
+#about{background:var(--cream);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center;margin-top:64px;}
+.about-img-stack{position:relative;height:620px;}
+.about-img-main{position:absolute;width:72%;height:85%;object-fit:cover;object-position:top;top:0;left:0;}
+.about-img-accent{position:absolute;width:52%;height:60%;object-fit:cover;object-position:center;bottom:0;right:0;border:6px solid var(--cream);}
+.about-text{}
+.about-quote{
+  font-family:var(--F);font-size:clamp(20px,2vw,28px);
+  font-weight:700;line-height:1.3;color:var(--ink);
+  margin:36px 0;padding-left:24px;
+  border-left:2px solid var(--orange);text-transform:uppercase;
+}
+.about-body{font-size:15px;color:var(--muted);line-height:1.95;font-weight:300;}
+.about-body p{margin-bottom:18px;}
+.about-body strong{color:var(--ink);font-weight:500;}
+
+/* ─── BLOG ─── */
+#blog{background:var(--card);}
+.blog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:60px;}
+.bcard{cursor:pointer;transition:transform .35s;}
+.bcard:hover{transform:translateY(-5px);}
+.bcard-img{aspect-ratio:4/3;overflow:hidden;margin-bottom:20px;}
+.bcard-img img{width:100%;height:100%;object-fit:cover;transition:transform .65s ease;}
+.bcard:hover .bcard-img img{transform:scale(1.05);}
+.bcard-tag{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-bottom:9px;}
+.bcard-title{font-family:var(--F);font-size:15px;font-weight:700;color:var(--ink);line-height:1.4;margin-bottom:9px;}
+.bcard-date{font-size:11px;color:var(--muted2);}
+
+/* ─── CONTACT ─── */
+#contact{background:var(--cream);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;margin-top:60px;}
+.contact-info{display:flex;flex-direction:column;gap:32px;}
+.ci-item{}
+.ci-label{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;}
+.ci-val{font-family:var(--F);font-size:16px;font-weight:600;color:var(--ink);}
+.ci-val a{color:var(--ink);text-decoration:none;}
+.contact-form{display:flex;flex-direction:column;gap:14px;}
+.cf-input{
+  width:100%;background:var(--card);border:1px solid var(--border2);
+  color:var(--ink);padding:14px 18px;font-size:14px;font-family:var(--B);
+  outline:none;transition:border-color .2s;
+}
+.cf-input:focus{border-color:var(--orange);}
+.cf-input::placeholder{color:var(--muted2);}
+.cf-textarea{
+  width:100%;background:var(--card);border:1px solid var(--border2);
+  color:var(--ink);padding:14px 18px;font-size:14px;font-family:var(--B);
+  outline:none;transition:border-color .2s;resize:vertical;min-height:130px;
+}
+.cf-textarea:focus{border-color:var(--orange);}
+.cf-textarea::placeholder{color:var(--muted2);}
+
+/* ─── FOOTER ─── */
+footer{background:var(--ink);color:var(--cream);padding:88px 52px 40px;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:52px;margin-bottom:60px;}
+.footer-brand-name{
+  font-family:var(--F);font-size:24px;font-weight:800;
+  letter-spacing:8px;text-transform:uppercase;margin-bottom:16px;
+}
+.footer-brand-desc{font-size:13px;color:rgba(245,240,232,.35);line-height:1.85;max-width:240px;font-weight:300;}
+.footer-col-title{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,240,232,.3);margin-bottom:20px;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:12px;}
+.footer-links a{font-size:13px;color:rgba(245,240,232,.45);text-decoration:none;transition:color .2s;font-weight:300;}
+.footer-links a:hover{color:var(--cream);}
+.footer-bottom{
+  border-top:1px solid rgba(245,240,232,.07);padding-top:28px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+}
+.footer-copy{font-family:var(--M);font-size:10px;color:rgba(245,240,232,.22);letter-spacing:1.5px;}
+.footer-tagline{font-family:var(--F);font-size:11px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:rgba(245,240,232,.22);}
+
+/* ─── CART SIDEBAR ─── */
+.cart-overlay{position:fixed;inset:0;background:rgba(26,25,23,.45);z-index:1400;display:none;backdrop-filter:blur(2px);}
+.cart-overlay.open{display:block;}
+.cart-sidebar{
+  position:fixed;top:0;right:0;bottom:0;width:400px;
+  background:var(--cream);z-index:1500;
+  transform:translateX(100%);
+  transition:transform .35s cubic-bezier(.4,0,.2,1);
+  display:flex;flex-direction:column;
+}
+.cart-sidebar.open{transform:translateX(0);}
+.cart-hd{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:24px 28px;border-bottom:1px solid var(--border);
+}
+.cart-hd-title{font-family:var(--F);font-size:18px;font-weight:800;text-transform:uppercase;letter-spacing:2px;}
+.cart-close{background:none;border:none;font-size:14px;color:var(--muted);transition:color .2s;}
+.cart-close:hover{color:var(--ink);}
+.cart-body{flex:1;overflow-y:auto;padding:20px 28px;}
+.cart-empty-state{text-align:center;padding:60px 20px;}
+.cart-empty-icon{font-size:32px;opacity:.15;margin-bottom:14px;}
+.cart-empty-text{font-family:var(--F);font-size:20px;font-weight:700;text-transform:uppercase;margin-bottom:6px;}
+.cart-empty-sub{font-size:12px;color:var(--muted);letter-spacing:1px;}
+.cart-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--border);}
+.cart-item:last-child{border-bottom:none;}
+.cart-item-img{width:60px;height:76px;object-fit:cover;object-position:top;flex-shrink:0;background:var(--muted2);}
+.cart-item-name{font-size:13px;font-weight:500;margin-bottom:3px;}
+.cart-item-sub{font-size:11px;color:var(--muted);margin-bottom:8px;}
+.cart-qty-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+.qty-btn{
+  width:24px;height:24px;background:none;border:1px solid var(--border2);
+  color:var(--ink);font-size:13px;display:flex;align-items:center;justify-content:center;
+  transition:all .2s;
+}
+.qty-btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.qty-num{font-size:13px;font-weight:500;min-width:20px;text-align:center;}
+.cart-item-price{font-family:var(--M);font-size:13px;color:var(--orange);}
+.cart-item-rm{background:none;border:none;color:var(--muted2);font-size:12px;transition:color .2s;margin-left:auto;align-self:flex-start;}
+.cart-item-rm:hover{color:var(--ink);}
+.cart-foot{padding:20px 28px;border-top:1px solid var(--border);}
+.cart-totals{margin-bottom:16px;}
+.cart-tot-row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px;}
+.cart-tot-row.grand{font-size:16px;color:var(--ink);font-weight:500;border-top:1px solid var(--border2);padding-top:12px;margin-top:4px;}
+.cart-checkout-btn{
+  width:100%;background:var(--ink);color:var(--cream);border:none;
+  padding:15px;font-family:var(--B);font-size:11px;letter-spacing:2.5px;
+  text-transform:uppercase;font-weight:500;transition:background .2s;margin-bottom:8px;
+}
+.cart-checkout-btn:hover{background:var(--orange);}
+.cart-continue-btn{
+  width:100%;background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:11px;font-family:var(--B);font-size:10px;letter-spacing:2px;
+  text-transform:uppercase;transition:all .2s;
+}
+.cart-continue-btn:hover{border-color:var(--ink);color:var(--ink);}
+
+/* ─── PRODUCT MODAL ─── */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(26,25,23,.55);
+  z-index:2000;display:none;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);
+}
+.modal-overlay.open{display:flex;}
+.modal{
+  background:var(--cream);max-width:860px;width:calc(100% - 40px);
+  max-height:90vh;display:grid;grid-template-columns:1fr 1fr;
+  position:relative;overflow:hidden;
+}
+.modal-img-side{overflow:hidden;}
+.modal-img-main{width:100%;height:100%;object-fit:cover;object-position:top;}
+.modal-img-ph{
+  width:100%;height:100%;min-height:400px;
+  background:var(--muted2);display:flex;
+  align-items:center;justify-content:center;
+}
+.modal-body{
+  padding:44px 40px;overflow-y:auto;display:flex;
+  flex-direction:column;justify-content:space-between;
+}
+.modal-tag{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-bottom:12px;}
+.modal-name{font-family:var(--F);font-size:28px;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;margin-bottom:10px;}
+.modal-price{font-family:var(--M);font-size:20px;color:var(--orange);margin-bottom:16px;}
+.modal-desc{font-size:14px;color:var(--muted);line-height:1.8;font-weight:300;margin-bottom:16px;}
+.modal-bullets{font-size:13px;color:var(--muted);line-height:1.8;padding-left:18px;margin-bottom:24px;}
+.modal-bullets li{margin-bottom:4px;}
+.size-label{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;}
+.size-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px;}
+.size-btn{
+  width:44px;height:44px;border:1px solid var(--border2);
+  background:none;color:var(--ink);font-size:12px;font-family:var(--B);transition:all .2s;
+}
+.size-btn:hover{border-color:var(--ink);}
+.size-btn.on{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.modal-actions{display:flex;flex-direction:column;gap:8px;}
+.btn-add-cart{
+  background:var(--ink);color:var(--cream);border:none;
+  padding:14px;font-family:var(--B);font-size:11px;
+  letter-spacing:2.5px;text-transform:uppercase;font-weight:500;transition:background .2s;
+}
+.btn-add-cart:hover{background:var(--orange);}
+.btn-add-wl{
+  background:none;color:var(--muted);border:1px solid var(--border2);
+  padding:12px;font-family:var(--B);font-size:10px;
+  letter-spacing:2px;text-transform:uppercase;transition:all .2s;
+}
+.btn-add-wl:hover{border-color:var(--ink);color:var(--ink);}
+.modal-close{
+  position:absolute;top:18px;right:18px;
+  background:none;border:none;font-size:16px;color:var(--muted);
+  transition:color .2s;
+}
+.modal-close:hover{color:var(--ink);}
+
+/* ─── BUTTONS ─── */
+.btn-dark{
+  background:var(--ink);color:var(--cream);border:none;
+  padding:15px 36px;font-family:var(--B);font-size:11px;
+  letter-spacing:2.5px;text-transform:uppercase;font-weight:500;transition:all .25s;
+}
+.btn-dark:hover{background:var(--orange);transform:translateY(-1px);}
+.btn-ghost{
+  background:transparent;color:var(--ink);border:1px solid var(--border2);
+  padding:14px 32px;font-family:var(--B);font-size:11px;
+  letter-spacing:2px;text-transform:uppercase;font-weight:400;transition:all .25s;
+}
+.btn-ghost:hover{border-color:var(--ink);}
+
+/* ─── CHECKOUT PAGE ─── */
+.checkout-page{display:none;position:fixed;inset:0;background:var(--cream);z-index:2000;overflow-y:auto;}
+.checkout-page.open{display:block;}
+.checkout-inner{max-width:1060px;margin:0 auto;padding:108px 44px 64px;}
+.checkout-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:56px;}
+.checkout-hd-title{font-family:var(--F);font-size:52px;font-weight:800;letter-spacing:-1px;text-transform:uppercase;}
+.co-close{
+  background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:8px 20px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+  font-family:var(--B);transition:all .2s;
+}
+.co-close:hover{border-color:var(--ink);color:var(--ink);}
+.checkout-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;}
+.co-section{background:var(--card);padding:36px;margin-bottom:16px;}
+.co-section-title{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:24px;}
+.co-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.co-input{
+  width:100%;background:var(--cream);border:1px solid var(--border2);
+  color:var(--ink);padding:13px 16px;font-size:14px;font-family:var(--B);
+  outline:none;transition:border-color .2s;margin-bottom:10px;
+}
+.co-input:focus{border-color:var(--orange);}
+.co-input::placeholder{color:var(--muted2);}
+.co-input.err{border-color:#c0392b;background:#fdf5f5;}
+.f-err{font-size:11px;color:#c0392b;margin-top:-6px;margin-bottom:8px;display:none;}
+.f-err.show{display:block;}
+.pm-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+.pm-opt{
+  flex:1;min-width:120px;background:var(--cream);border:1px solid var(--border2);
+  padding:12px 14px;display:flex;align-items:center;gap:10px;
+  font-size:12px;color:var(--muted);font-family:var(--B);letter-spacing:.5px;transition:all .2s;
+}
+.pm-opt:hover,.pm-opt.sel{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.pm-opt-icon{font-size:16px;}
+.pm-detail{margin-top:14px;display:none;padding:16px;background:var(--cream);border:1px solid var(--border);}
+.pm-detail.show{display:block;}
+.co-summary{background:var(--card);padding:36px;position:sticky;top:88px;}
+.co-sum-title{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:24px;}
+.co-item{display:flex;gap:12px;align-items:start;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--border);}
+.co-item-img{width:52px;height:66px;object-fit:cover;object-position:top;flex-shrink:0;}
+.co-item-img-ph{width:52px;height:66px;background:var(--muted2);flex-shrink:0;}
+.co-item-name{font-size:12px;font-weight:500;margin-bottom:2px;}
+.co-item-sub{font-size:10px;color:var(--muted);}
+.co-item-price{font-family:var(--M);font-size:13px;color:var(--orange);margin-left:auto;flex-shrink:0;}
+.co-tot-row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px;}
+.co-tot-row.grand{font-size:16px;color:var(--ink);font-weight:500;border-top:1px solid var(--border2);padding-top:14px;margin-top:6px;}
+.co-tot-row.grand span:last-child{font-family:var(--M);}
+.place-order-btn{
+  width:100%;background:var(--ink);color:var(--cream);border:none;
+  padding:16px;font-family:var(--B);font-size:11px;letter-spacing:2.5px;
+  text-transform:uppercase;font-weight:500;transition:background .2s;margin-top:20px;
+}
+.place-order-btn:hover{background:var(--orange);}
+
+/* ─── ORDER CONFIRM ─── */
+.order-confirm{display:none;position:fixed;inset:0;background:var(--cream);z-index:3000;overflow-y:auto;}
+.order-confirm.open{display:flex;align-items:center;justify-content:center;}
+.confirm-inner{max-width:560px;width:100%;padding:64px 44px;text-align:center;}
+.confirm-check{
+  width:68px;height:68px;border-radius:50%;background:var(--orange);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 30px;font-size:24px;color:#fff;animation:popIn .4s ease;
+}
+@keyframes popIn{0%{transform:scale(0);}70%{transform:scale(1.15);}100%{transform:scale(1);}}
+.confirm-title{font-family:var(--F);font-size:48px;font-weight:800;letter-spacing:-1px;text-transform:uppercase;margin-bottom:10px;}
+.confirm-sub{font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:28px;}
+.confirm-oid{
+  background:var(--ink);color:var(--cream);padding:16px 28px;
+  font-family:var(--M);font-size:18px;letter-spacing:4px;
+  display:inline-block;margin-bottom:28px;
+}
+.confirm-items{background:var(--card);padding:22px;text-align:left;margin-bottom:24px;border:1px solid var(--border);}
+.confirm-items-title{font-family:var(--M);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+.confirm-item-row{display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid var(--border);}
+.confirm-item-row:last-child{border-bottom:none;}
+.confirm-email{font-size:12px;color:var(--muted);margin-bottom:28px;}
+
+/* ─── TRACKING PAGE ─── */
+.tracking-page{display:none;position:fixed;inset:0;background:var(--cream);z-index:2000;overflow-y:auto;}
+.tracking-page.open{display:block;}
+.tracking-inner{max-width:680px;margin:0 auto;padding:108px 44px 64px;}
+.tracking-title{font-family:var(--F);font-size:52px;font-weight:800;text-transform:uppercase;letter-spacing:-1px;margin-bottom:8px;}
+.tracking-sub{font-size:15px;color:var(--muted);margin-bottom:40px;}
+.tracking-row{display:flex;gap:10px;margin-bottom:44px;}
+.tracking-inp{
+  flex:1;background:var(--card);border:1px solid var(--border2);
+  color:var(--ink);padding:14px 18px;font-size:14px;font-family:var(--B);outline:none;
+}
+.tracking-inp:focus{border-color:var(--orange);}
+.tracking-submit{
+  background:var(--ink);color:var(--cream);border:none;
+  padding:14px 26px;font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  font-family:var(--B);white-space:nowrap;transition:background .2s;
+}
+.tracking-submit:hover{background:var(--orange);}
+.tracking-card{background:var(--card);padding:36px;border:1px solid var(--border);}
+.tracking-oid{font-family:var(--M);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
+.tracking-status{font-family:var(--F);font-size:30px;font-weight:800;color:var(--orange);text-transform:uppercase;margin-bottom:24px;}
+.tracking-steps{display:flex;flex-direction:column;gap:0;}
+.t-step{display:flex;gap:18px;align-items:flex-start;padding-bottom:24px;position:relative;}
+.t-step:last-child{padding-bottom:0;}
+.t-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;margin-top:4px;position:relative;z-index:1;}
+.t-step.done .t-dot{background:var(--sage);}
+.t-step.cur .t-dot{background:var(--orange);box-shadow:0 0 0 4px rgba(201,106,42,.2);}
+.t-step.pend .t-dot{background:var(--muted2);border:2px solid var(--border2);}
+.t-line{position:absolute;left:5px;top:16px;bottom:0;width:2px;background:var(--border);}
+.t-step.done .t-line{background:var(--sage);}
+.t-step:last-child .t-line{display:none;}
+.t-label{font-size:14px;font-weight:500;margin-bottom:3px;}
+.t-step.pend .t-label{color:var(--muted);}
+.t-date{font-size:12px;color:var(--muted);}
+
+/* ─── WISHLIST PAGE ─── */
+.wishlist-page{display:none;position:fixed;inset:0;background:var(--cream);z-index:2000;overflow-y:auto;}
+.wishlist-page.open{display:block;}
+.wishlist-inner{max-width:900px;margin:0 auto;padding:108px 44px 64px;}
+.page-title{font-family:var(--F);font-size:52px;font-weight:800;text-transform:uppercase;letter-spacing:-1px;margin-bottom:8px;}
+.page-sub{font-size:14px;color:var(--muted);margin-bottom:40px;}
+.page-close-btn{
+  background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:9px 20px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+  font-family:var(--B);display:inline-block;margin-bottom:40px;transition:all .2s;
+}
+.page-close-btn:hover{border-color:var(--ink);color:var(--ink);}
+.wishlist-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.wcard{background:var(--card);border:1px solid var(--border);overflow:hidden;}
+.wcard-img{aspect-ratio:3/4;overflow:hidden;}
+.wcard-img img{width:100%;height:100%;object-fit:cover;object-position:top;}
+.wcard-img-ph{width:100%;height:100%;background:var(--muted2);display:flex;align-items:center;justify-content:center;}
+.wcard-body{padding:18px;}
+.wcard-name{font-family:var(--F);font-size:15px;font-weight:700;margin-bottom:4px;}
+.wcard-price{font-family:var(--M);font-size:14px;color:var(--orange);margin-bottom:14px;}
+.wcard-actions{display:flex;gap:6px;}
+.wcard-add{
+  flex:1;background:var(--ink);color:var(--cream);border:none;
+  padding:10px;font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  font-weight:500;font-family:var(--B);transition:background .2s;
+}
+.wcard-add:hover{background:var(--orange);}
+.wcard-rm{
+  background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:10px 14px;font-size:12px;transition:all .2s;
+}
+.wcard-rm:hover{border-color:var(--ink);color:var(--ink);}
+
+/* ─── SIGN IN MODAL ─── */
+.signin-overlay{position:fixed;inset:0;background:rgba(26,25,23,.55);z-index:2100;display:none;align-items:center;justify-content:center;backdrop-filter:blur(5px);}
+.signin-overlay.open{display:flex;}
+.signin-modal{background:var(--cream);max-width:420px;width:calc(100% - 48px);padding:52px 48px;position:relative;}
+.signin-title{font-family:var(--F);font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:-1px;margin-bottom:6px;}
+.signin-sub{font-size:13px;color:var(--muted);margin-bottom:30px;line-height:1.65;}
+.si-input{
+  width:100%;background:var(--card);border:1px solid var(--border2);
+  color:var(--ink);padding:13px 16px;font-size:14px;font-family:var(--B);
+  outline:none;transition:border-color .2s;margin-bottom:12px;
+}
+.si-input:focus{border-color:var(--orange);}
+.si-input::placeholder{color:var(--muted2);}
+.si-btn{
+  width:100%;background:var(--ink);color:var(--cream);border:none;
+  padding:14px;font-family:var(--B);font-size:11px;letter-spacing:2.5px;
+  text-transform:uppercase;font-weight:500;transition:background .2s;margin-top:4px;
+}
+.si-btn:hover{background:var(--orange);}
+.si-note{font-size:11px;color:var(--muted);text-align:center;margin-top:14px;line-height:1.65;}
+
+/* ─── BLOG PAGE ─── */
+.blog-page{display:none;position:fixed;inset:0;background:var(--cream);z-index:2000;overflow-y:auto;}
+.blog-page.open{display:block;}
+.blog-inner{max-width:700px;margin:0 auto;padding:108px 44px 88px;}
+.blog-page-tag{font-family:var(--M);font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--orange);margin-bottom:14px;}
+.blog-page-title{font-family:var(--F);font-size:clamp(32px,5vw,56px);font-weight:800;line-height:1;letter-spacing:-1px;margin-bottom:16px;text-transform:uppercase;}
+.blog-page-date{font-size:12px;color:var(--muted2);margin-bottom:36px;}
+.blog-hero-img{aspect-ratio:16/9;overflow:hidden;margin-bottom:44px;}
+.blog-hero-img img{width:100%;height:100%;object-fit:cover;}
+.blog-body{font-size:16px;line-height:2;color:rgba(26,25,23,.65);font-weight:300;}
+.blog-body p{margin-bottom:26px;}
+.blog-body strong{color:var(--ink);font-weight:500;}
+
+/* ─── POLICY PAGES ─── */
+.policy-page{display:none;position:fixed;inset:0;background:var(--cream);z-index:2000;overflow-y:auto;}
+.policy-page.open{display:block;}
+.policy-inner{max-width:640px;margin:0 auto;padding:108px 44px 88px;}
+.policy-title{font-family:var(--F);font-size:48px;font-weight:800;text-transform:uppercase;letter-spacing:-1px;margin-bottom:40px;}
+.policy-body h3{font-size:15px;font-weight:600;margin:28px 0 10px;letter-spacing:.3px;}
+.policy-body p{font-size:14px;color:var(--muted);line-height:1.85;margin-bottom:14px;}
+.policy-body a{color:var(--orange);}
+
+/* ─── COOKIE BANNER ─── */
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;background:var(--ink);color:var(--cream);
+  padding:20px 52px;display:none;align-items:center;
+  justify-content:space-between;gap:24px;z-index:1800;
+  transform:translateY(110%);transition:transform .4s;
+}
+.cookie-banner.show{transform:translateY(0);display:flex;}
+.cookie-text{font-size:13px;color:rgba(245,240,232,.55);line-height:1.65;max-width:560px;}
+.cookie-text a{color:var(--orange-pale);}
+.cookie-btns{display:flex;gap:10px;flex-shrink:0;}
+.ck-accept{
+  background:var(--orange);color:#fff;border:none;padding:9px 24px;
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;font-family:var(--B);transition:background .2s;
+}
+.ck-accept:hover{background:var(--orange-l);}
+.ck-decline{
+  background:none;border:1px solid rgba(245,240,232,.2);color:rgba(245,240,232,.45);
+  padding:9px 24px;font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  font-family:var(--B);transition:all .2s;
+}
+.ck-decline:hover{color:var(--cream);}
+
+/* ─── TOAST ─── */
+.toast{
+  position:fixed;bottom:72px;left:50%;
+  transform:translateX(-50%) translateY(60px);
+  background:var(--ink);color:var(--cream);padding:12px 26px;
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  font-family:var(--M);z-index:9999;opacity:0;
+  transition:transform .3s,opacity .3s;pointer-events:none;
+  white-space:nowrap;border-left:3px solid var(--orange);
+}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
+
+/* ─── NEWSLETTER ─── */
+.newsletter{
+  background:var(--ink);padding:96px 52px;
+  display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center;
+}
+.nl-left .section-label{color:var(--orange-pale);}
+.nl-left .section-label::before{background:var(--orange-pale);}
+.nl-left .section-label::after{background:rgba(245,240,232,.08);}
+.nl-h{
+  font-family:var(--F);font-size:clamp(44px,5vw,72px);
+  font-weight:800;color:var(--cream);line-height:.88;
+  margin-bottom:14px;text-transform:uppercase;letter-spacing:-2px;
+}
+.nl-sub{font-size:14px;color:rgba(245,240,232,.4);line-height:1.85;font-weight:300;}
+.nl-form{display:flex;gap:0;}
+.nl-input{
+  flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(245,240,232,.1);
+  color:var(--cream);padding:15px 20px;font-size:14px;font-family:var(--B);
+  outline:none;transition:border-color .2s;
+}
+.nl-input:focus{border-color:var(--orange-pale);}
+.nl-input::placeholder{color:rgba(245,240,232,.25);}
+.nl-btn{
+  background:var(--orange);color:#fff;border:none;padding:15px 26px;
+  font-family:var(--B);font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  font-weight:500;transition:background .2s;flex-shrink:0;
+}
+.nl-btn:hover{background:var(--orange-l);}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1200px){
+  .products-grid{grid-template-columns:repeat(3,1fr);}
+}
+@media(max-width:1024px){
+  nav{padding:0 28px;}
+  .section{padding:80px 28px;}
+  .hero-content{padding:64px 36px;}
+  .editorial{grid-template-columns:1fr;}
+  .editorial-img{display:none;}
+  .footer-top{grid-template-columns:1fr 1fr 1fr;gap:40px;}
+  .newsletter{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .about-img-stack{display:none;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .stats .stat:nth-child(2){border-bottom:1px solid var(--border);}
+  .testimonial-grid{grid-template-columns:1fr 1fr;}
+  .editorial-break-text{bottom:44px;left:40px;right:20%;}
+  .products-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:768px){
+  nav{padding:0 18px;height:58px;background:rgba(255,255,255,0.95);}
+  .nav-links{display:none;}
+  .hero{min-height:90vh;padding:80px 22px 50px;}
+  .hero-content{padding:0;width:95%;}
+  .hero-title{font-size:clamp(36px,11vw,64px);letter-spacing:-1px;max-width:100%;}
+  .hero-title em{padding-left:0;}
+  .hero-tagline{font-size:10px;letter-spacing:2px;margin-bottom:24px;}
+  .hero-actions{flex-direction:column;gap:12px;margin-top:16px;position:relative;z-index:3;}
+  .hero-actions .btn-dark,.hero-actions .btn-ghost{width:100%;text-align:center;padding:14px 24px;}
+  .h-scroll-track .pcard{width:240px;}
+  .builder-wrap{grid-template-columns:1fr;}
+  .checkout-grid{grid-template-columns:1fr;}
+  .co-row{grid-template-columns:1fr;}
+  .blog-grid{grid-template-columns:1fr 1fr;}
+  .modal{grid-template-columns:1fr;}
+  .modal-img-side{display:none;}
+  .footer-top{grid-template-columns:1fr 1fr;gap:28px;}
+  .newsletter{padding:64px 24px;}
+  .stats{grid-template-columns:1fr;}
+  .stat{border-right:none;border-bottom:1px solid var(--border);}
+  .wishlist-grid{grid-template-columns:1fr 1fr;}
+  .testimonial-grid{grid-template-columns:1fr;}
+  .editorial-break{height:400px;}
+  .editorial-break-text{left:28px;right:5%;}
+  .products-grid{grid-template-columns:repeat(2,1fr);}
+  .mission-grid{grid-template-columns:1fr;gap:40px;margin-top:32px;}
+  .mission-grid h3{font-size:18px;}
+  .mission-grid ul li{font-size:14px;}
+  .mission-grid>div:last-child>div{padding:28px;}
+}
+@media(max-width:480px){
+  .blog-grid{grid-template-columns:1fr;}
+  .section{padding:64px 18px;}
+  nav{padding:0 16px;}
+  .cart-sidebar{width:100%;}
+  .products-grid{grid-template-columns:1fr 1fr;}
+}
+.subfilter-row {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.subfab {
+  background: none;
+  border: 1px solid var(--border2);
+  color: var(--muted);
+  padding: 6px 16px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all .2s;
+  font-family: var(--B);
+}
+.subfab.on, .subfab:hover {
+  background: var(--orange);
+  color: #fff;
+  border-color: var(--orange);
+}
+
+@media(max-width:640px){
+  #mission>div:last-child{grid-template-columns:1fr;gap:40px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ COOKIE BANNER ═══ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-text">We use cookies to personalize your experience and analyze site traffic. See our <a href="#" onclick="openPolicy('privacy');return false;">Privacy Policy</a>.</div>
+  <div class="cookie-btns">
+    <button class="ck-accept" onclick="acceptCookies()">Accept</button>
+    <button class="ck-decline" onclick="declineCookies()">Decline</button>
+  </div>
+</div>
+
+<!-- ═══ TOAST ═══ -->
+<div class="toast" id="toast"></div>
+
+<!-- ═══ NAV ═══ -->
+<nav id="mainNav">
+  <a class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">REWEAVE</a>
+  <ul class="nav-links">
+    <li><a onclick="window.scrollTo({top:0,behavior:'smooth'})">Home</a></li>
+    <li><a onclick="smoothTo('mission')">Mission</a></li>
+    <li><a onclick="smoothTo('products')">Shop</a></li>
+    <li><a onclick="smoothTo('about')">About</a></li>
+    <li><a onclick="smoothTo('blog')">Journal</a></li>
+    <li><a onclick="smoothTo('contact')">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-btn" onclick="openWishlistPage()" title="Wishlist">Wishlist <span id="wlCount" style="display:none;font-family:var(--M);color:var(--orange);font-size:10px;"></span></button>
+    <button class="nav-btn" onclick="openTracking()">Track</button>
+    <button class="nav-btn" id="signInBtn" onclick="openSignIn()">Sign In</button>
+    <button class="nav-cart-btn" onclick="openCart()">Bag <span class="cart-ct" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<div class="hero">
+  <div class="hero-bg">
+    <img src="headerimage/pexels-tima-miroshnichenko-5560218.jpg" alt="REWEAVE SS26 campaign streetwear India oversized fashion rPET recycled fabric minimal aesthetic">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">SS 2026 Collection</div>
+    <h1 class="hero-title">Wear the<em>Future.</em></h1>
+    <div class="hero-tagline">Design-led sustainable streetwear from India — rPET fabric, built to last</div>
+    <div class="hero-actions">
+      <button class="btn-dark" onclick="smoothTo('products')">Shop Collection</button>
+      <button class="btn-ghost" onclick="smoothTo('builder')">Build Your Fit</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MISSION & VISION ═══ -->
+<section class="section" id="mission" style="background:var(--card);">
+  <div class="section-label">Our Purpose</div>
+  <h2 class="section-h">Mission <em>&amp;</em> Vision</h2>
+  <div class="mission-grid">
+    <div>
+      <h3 style="font-family:var(--F);font-size:22px;font-weight:700;color:#111;margin-bottom:20px;text-transform:uppercase;letter-spacing:1px;">Our Mission</h3>
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;">
+        <li style="display:flex;align-items:flex-start;gap:14px;font-size:15px;color:#444;line-height:1.7;font-weight:400;">
+          <span style="color:var(--orange);font-size:16px;line-height:1;margin-top:2px;">•</span>
+          <span>To create high-quality apparel using recycled and sustainable materials</span>
+        </li>
+        <li style="display:flex;align-items:flex-start;gap:14px;font-size:15px;color:#444;line-height:1.7;font-weight:400;">
+          <span style="color:var(--orange);font-size:16px;line-height:1;margin-top:2px;">•</span>
+          <span>To integrate responsible practices across the production and supply chain</span>
+        </li>
+        <li style="display:flex;align-items:flex-start;gap:14px;font-size:15px;color:#444;line-height:1.7;font-weight:400;">
+          <span style="color:var(--orange);font-size:16px;line-height:1;margin-top:2px;">•</span>
+          <span>To offer products that combine comfort, design, and affordability</span>
+        </li>
+        <li style="display:flex;align-items:flex-start;gap:14px;font-size:15px;color:#444;line-height:1.7;font-weight:400;">
+          <span style="color:var(--orange);font-size:16px;line-height:1;margin-top:2px;">•</span>
+          <span>To promote conscious consumption among modern consumers</span>
+        </li>
+        <li style="display:flex;align-items:flex-start;gap:14px;font-size:15px;color:#444;line-height:1.7;font-weight:400;">
+          <span style="color:var(--orange);font-size:16px;line-height:1;margin-top:2px;">•</span>
+          <span>To continuously innovate in fabric and product development</span>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="font-family:var(--F);font-size:22px;font-weight:700;color:#111;margin-bottom:20px;text-transform:uppercase;letter-spacing:1px;">Our Vision</h3>
+      <div style="background:var(--cream);padding:40px;border-left:3px solid var(--orange);">
+        <p style="font-family:var(--F);font-size:18px;font-weight:500;color:#111;line-height:1.6;font-style:italic;">"To become a leading sustainable apparel brand that transforms the way people consume fashion by making sustainable clothing accessible, practical, and widely adopted."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mission-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  margin-top:40px;
+}
+</style>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker">
+  <div class="ticker-track" id="tickerTrack">
+    <span class="ticker-item">Wear the Future</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Design-Led Streetwear India</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Made in Mumbai</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">SS 2026</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Free Shipping Above ₹999</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">rPET Recycled Fabric</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Thoughtful by Design</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Wear the Future</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Design-Led Streetwear India</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Made in Mumbai</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">SS 2026</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Free Shipping Above ₹999</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">rPET Recycled Fabric</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    <span class="ticker-item">Thoughtful by Design</span><span class="ticker-sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="section" id="products">
+  <div class="products-top">
+    <div>
+      <div class="section-label">The Collection</div>
+      <h2 class="section-h">Shop <em>Reweave</em></h2>
+    </div>
+   <div class="filter-row">
+  <button class="ftab on" onclick="filterProducts('all',this)">All</button>
+  <button class="ftab" onclick="filterProducts('men',this)">Men</button>
+  <button class="ftab" onclick="filterProducts('women',this)">Women</button>
+  <button class="ftab" onclick="filterProducts('tshirts',this)">T-Shirts</button>
+  <button class="ftab" onclick="filterProducts('trackpants',this)">Trackpants</button>
+</div>
+<div class="subfilter-row" id="subfilterRow" style="display:none;">
+  <button class="subfab on" onclick="applySubfilter('all',this)">All</button>
+  <button class="subfab" onclick="applySubfilter('men',this)">Men</button>
+  <button class="subfab" onclick="applySubfilter('women',this)">Women</button>
+</div>
+  </div>
+
+  <div id="productsContainer">
+    <!-- Best Sellers horizontal scroll -->
+    <div class="h-scroll-section" id="bestSellersSection">
+      <div class="h-scroll-label">Best Sellers</div>
+      <div class="h-scroll-track" id="bestSellersTrack"></div>
+    </div>
+    <!-- All Products grid -->
+    <div class="all-products-section" id="allProductsSection">
+      <div class="all-products-label" id="allProductsLabel">All Pieces</div>
+      <div class="products-grid" id="allProductsGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FULL-WIDTH EDITORIAL BREAK 1 ═══ -->
+<div class="editorial-break">
+  <img src="WhatsApp Image 2026-03-31 at 17.33.12.jpeg" alt="REWEAVE editorial fashion shoot sustainable streetwear India minimal aesthetic rPET clothing"/>
+  <div class="editorial-break-overlay"></div>
+  <div class="editorial-break-text">
+    <div class="editorial-break-eyebrow">The Aesthetic</div>
+    <div class="editorial-break-title">Less noise.<br><em>More intention.</em></div>
+  </div>
+</div>
+
+<!-- ═══ EDITORIAL SPLIT ═══ -->
+<div class="editorial">
+  <div class="editorial-img">
+    <img src="extras/WhatsApp Image 2026-03-31 at 17.31.35.jpeg" alt="REWEAVE editorial fashion model sustainable eco-friendly streetwear India designer minimal">
+  </div>
+  <div class="editorial-body">
+    <div class="section-label">The Approach</div>
+    <h2 class="editorial-h">Not just what<br>you wear.<br><em>How you wear it.</em></h2>
+    <p class="editorial-p">Every piece in the Reweave collection starts as a visual concept. We design before we justify. The result is sustainable streetwear that earns its place in your wardrobe — for the way it looks, not for the story on the tag.</p>
+    <button class="btn-dark" style="background:var(--cream);color:var(--ink);" onclick="smoothTo('about')">Read Our Story</button>
+  </div>
+</div>
+
+<!-- ═══ STATS ═══ -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">5+</div>
+    <div class="stat-unit">Recycled bottles per piece</div>
+    <div class="stat-desc">Each garment repurposes plastic that would otherwise take centuries to break down in landfills.</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">100%</div>
+    <div class="stat-unit">rPET blend fabrics</div>
+    <div class="stat-desc">No virgin polyester. Every gram of material starts its life as something reclaimed and reborn.</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">0</div>
+    <div class="stat-unit">Guilt-based marketing</div>
+    <div class="stat-desc">We're not here to lecture. Just to make things that are worth wearing — and worth keeping.</div>
+  </div>
+</div>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="section-label">Worn &amp; Loved</div>
+  <h2 class="section-h">Real people.<br><em>Real fits.</em></h2>
+  <div class="testimonial-grid">
+    <div class="tcard">
+      <div class="tcard-stars"><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span></div>
+      <div class="tcard-body">"okay the quality literally broke my brain a little. worn the drift tee 30+ times and it still looks like i just bought it?? this is THE one."</div>
+      <div class="tcard-footer">
+        <div class="tcard-avatar-placeholder" style="background:linear-gradient(135deg,var(--orange),var(--orange-l));">A</div>
+        <div>
+          <div class="tcard-name">Anika R.</div>
+          <div class="tcard-meta">Mumbai · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars"><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span></div>
+      <div class="tcard-body">"bought the form track in slate and my whole rotation changed. fabric is stupid soft, looks expensive, and happens to be sustainable. rare combo honestly"</div>
+      <div class="tcard-footer">
+        <div class="tcard-avatar-placeholder" style="background:linear-gradient(135deg,var(--sage),var(--sage-l));">K</div>
+        <div>
+          <div class="tcard-name">Karan S.</div>
+          <div class="tcard-meta">Bangalore · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars"><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span></div>
+      <div class="tcard-body">"finally found a brand where the fit is actually good AND they're not greenwashing me. the flow track is chef's kiss every single time ngl"</div>
+      <div class="tcard-footer">
+        <div class="tcard-avatar-placeholder" style="background:linear-gradient(135deg,var(--sand),var(--sand-l));">P</div>
+        <div>
+          <div class="tcard-name">Priya M.</div>
+          <div class="tcard-meta">Delhi · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars"><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span><span class="tcard-star">★</span></div>
+      <div class="tcard-body">"unboxed it and immediately hit my whole group chat. everyone asking where it's from now. classic reweave effect. not going back to regular brands"</div>
+      <div class="tcard-footer">
+        <div class="tcard-avatar-placeholder" style="background:linear-gradient(135deg,var(--ink2),#5a5550);">R</div>
+        <div>
+          <div class="tcard-name">Rohan V.</div>
+          <div class="tcard-meta">Pune · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ OUTFIT BUILDER ═══ -->
+<section class="section" id="builder">
+  <div class="section-label">Mix &amp; Match</div>
+  <h2 class="section-h">Build <em>Your Fit</em></h2>
+  <p class="section-sub">Pick a top, pick a bottom. See it together, add it in one go.</p>
+  <div class="builder-wrap">
+    <div class="builder-col">
+      <div class="b-col-label">Choose a Top</div>
+      <div class="b-opts" id="bTops"></div>
+    </div>
+    <div class="builder-col">
+      <div class="b-col-label">Choose a Bottom</div>
+      <div class="b-opts" id="bBottoms"></div>
+    </div>
+    <div class="builder-col">
+      <div class="b-col-label">Your Look</div>
+      <div class="b-preview" id="bPreview">
+        <div class="b-preview-ph"><div class="b-preview-ph-text">Select pieces<br>to preview your outfit</div></div>
+      </div>
+      <button class="b-add-btn" id="bAddBtn" onclick="addBuilderToCart()">Add Both to Bag →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FULL-WIDTH EDITORIAL BREAK 2 ═══ -->
+<div class="editorial-break">
+  <img src="whole section image/wsimage2.jpg" alt="REWEAVE lookbook editorial sustainable eco-friendly fashion India minimal streetwear rPET clothing brand"/>
+  <div class="editorial-break-overlay"></div>
+  <div class="editorial-break-text">
+    <div class="editorial-break-eyebrow">SS 2026 — Mumbai</div>
+    <div class="editorial-break-title">Designed to<br><em>be worn.</em></div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="section" id="about" style="background:var(--card);">
+  <div class="section-label">Our Story</div>
+  <h2 class="section-h">Design first.<br><em>Everything else follows.</em></h2>
+  <div class="about-grid">
+    <div class="about-img-stack">
+      <img class="about-img-main" src="extras/extra1.jpg" alt="REWEAVE sustainable fashion brand India ethical clothing Mumbai design-led streetwear">
+      <img class="about-img-accent" src="extras/extra2.jpg" alt="rPET recycled fabric texture REWEAVE eco-friendly clothing India material detail">
+    </div>
+    <div class="about-text">
+      <div class="about-body">
+        <p>Reweave started with a simple idea — <strong>there's already enough material in the world.</strong> So we work with what exists, and we design pieces worth keeping.</p>
+        <p>Every graphic has a point of view. Every silhouette is chosen. We're not here to fill wardrobes — we're here to earn a spot in yours. India's streetwear scene is growing fast; we're building the sustainable side of it.</p>
+      </div>
+      <div class="about-quote">"We design to be worn. The responsible part just happens to follow."</div>
+      <div class="about-body">
+        <p>Plastic becomes fiber. Fiber becomes fabric. Fabric becomes something you actually reach for. That's the loop we're building — piece by piece, collection by collection — right here in Mumbai.</p>
+        <p>Every garment we release is the result of honest thinking: <strong>does this look good? Does it last? Could it have been made better?</strong> Three questions. Same order, every time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MARQUEE BAND ═══ -->
+<div class="marquee-band">
+  <div class="marquee-inner" id="marqueeInner">
+    <span class="marquee-item"><b>Designed in Mumbai</b> — Worn Everywhere</span>
+    <span class="marquee-item">Every Piece <b>Tells a Story</b></span>
+    <span class="marquee-item"><b>Wear the Future</b> — REWEAVE SS26</span>
+    <span class="marquee-item">Conscious <b>Without the Noise</b></span>
+    <span class="marquee-item">Recycled Fabric <b>Made Beautiful</b></span>
+    <span class="marquee-item"><b>Designed in Mumbai</b> — Worn Everywhere</span>
+    <span class="marquee-item">Every Piece <b>Tells a Story</b></span>
+    <span class="marquee-item"><b>Wear the Future</b> — REWEAVE SS26</span>
+    <span class="marquee-item">Conscious <b>Without the Noise</b></span>
+    <span class="marquee-item">Recycled Fabric <b>Made Beautiful</b></span>
+  </div>
+</div>
+
+<!-- ═══ BLOG ═══ -->
+<section class="section" id="blog" style="background:var(--card);">
+  <div class="section-label">Journal</div>
+  <h2 class="section-h" style="margin-bottom:0;">Thoughts &amp; <em>Threads</em></h2>
+  <div class="blog-grid">
+    <div class="bcard" onclick="openBlog(0)">
+      <div class="bcard-img"><img src="blog posts/blog1.jpg" alt="fast fashion environmental impact sustainable fashion India blog REWEAVE streetwear conscious clothing"></div>
+      <div class="bcard-tag">Sustainability</div>
+      <div class="bcard-title">Fast Fashion's Real Cost — And Why It's Still Growing</div>
+      <div class="bcard-date">March 2026</div>
+    </div>
+    <div class="bcard" onclick="openBlog(1)">
+      <div class="bcard-img"><img src="blog posts/blog2.jpg" alt="plastic waste recycling rPET fabric eco-friendly clothing India REWEAVE journal recycled streetwear"></div>
+      <div class="bcard-tag">Environment</div>
+      <div class="bcard-title">Plastic Waste &amp; Fashion: How Recycling Actually Works</div>
+      <div class="bcard-date">February 2026</div>
+    </div>
+    <div class="bcard" onclick="openBlog(2)">
+      <div class="bcard-img"><img src="blog posts/blog3.jpg" alt="circular fashion sustainable clothing India reduce reuse recycle REWEAVE conscious brand"></div>
+      <div class="bcard-tag">Circular Fashion</div>
+      <div class="bcard-title">Reduce, Reuse, Recycle: What Circular Fashion Actually Means</div>
+      <div class="bcard-date">January 2026</div>
+    </div>
+    <div class="bcard" onclick="openBlog(3)">
+      <div class="bcard-img"><img src="blog posts/blog4.jpg" alt="sustainable D2C fashion India streetwear brand Mumbai REWEAVE industry contemporary label"></div>
+      <div class="bcard-tag">Industry</div>
+      <div class="bcard-title">The Rise of Sustainable D2C: Why Indian Brands Are Leading</div>
+      <div class="bcard-date">December 2025</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NEWSLETTER ═══ -->
+<div class="newsletter">
+  <div class="nl-left">
+    <div class="section-label">Stay Connected</div>
+    <h2 class="nl-h">Drops before<br>anyone else.</h2>
+    <p class="nl-sub">Early access to new collections, restocks, and stories from the studio.</p>
+  </div>
+  <div>
+    <div class="nl-form">
+      <input class="nl-input" type="email" placeholder="your@email.com" id="nlEmail">
+      <button class="nl-btn" onclick="subscribeNewsletter()">Subscribe →</button>
+    </div>
+    <p style="font-size:11px;color:rgba(245,240,232,.25);margin-top:14px;font-family:var(--M);">No spam. Unsubscribe anytime.</p>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="section" id="contact" style="background:var(--cream);">
+  <div class="section-label">Get in Touch</div>
+  <h2 class="section-h">Say <em>Hello</em></h2>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="ci-item"><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:hello@reweave.in">hello@reweave.in</a></div></div>
+      <div class="ci-item"><div class="ci-label">Instagram</div><div class="ci-val">@reweave.in</div></div>
+      <div class="ci-item"><div class="ci-label">Location</div><div class="ci-val">Mumbai, India</div></div>
+      <div class="ci-item"><div class="ci-label">Support Hours</div><div class="ci-val">Mon–Sat, 10am–6pm IST</div></div>
+    </div>
+    <div class="contact-form">
+      <input class="cf-input" id="cfName" placeholder="Your Name" type="text">
+      <input class="cf-input" id="cfEmail" placeholder="Email Address" type="email">
+      <textarea class="cf-textarea" id="cfMsg" placeholder="Your message…"></textarea>
+      <button class="btn-dark" onclick="submitContact()">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">REWEAVE</div>
+      <div class="footer-brand-desc">Design-led sustainable streetwear from Mumbai. Made for everyday movement, built with quiet responsibility.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Shop</div>
+      <ul class="footer-links">
+        <li><a onclick="filterProducts('men',null);smoothTo('products')">Men</a></li>
+        <li><a onclick="filterProducts('women',null);smoothTo('products')">Women</a></li>
+        <li><a onclick="filterProducts('tshirts',null);smoothTo('products')">T-Shirts</a></li>
+        <li><a onclick="filterProducts('trackpants',null);smoothTo('products')">Trackpants</a></li>
+        <li><a onclick="smoothTo('builder')">Outfit Builder</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Brand</div>
+      <ul class="footer-links">
+        <li><a onclick="smoothTo('mission')">Mission</a></li>
+        <li><a onclick="smoothTo('about')">Our Story</a></li>
+        <li><a onclick="smoothTo('blog')">Journal</a></li>
+        <li><a onclick="smoothTo('contact')">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Support</div>
+      <ul class="footer-links">
+        <li><a onclick="openPolicy('shipping')">Shipping</a></li>
+        <li><a onclick="openPolicy('returns')">Returns</a></li>
+        <li><a onclick="openTracking()">Track Order</a></li>
+        <li><a onclick="openPolicy('privacy')">Privacy</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-links">
+        <li><a onclick="openPolicy('terms')">Terms</a></li>
+        <li><a onclick="openPolicy('cookie')">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 REWEAVE. All rights reserved.</div>
+    <div class="footer-tagline">Wear the Future.</div>
+  </div>
+</footer>
+
+<!-- ═══ CART SIDEBAR ═══ -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-hd">
+    <span class="cart-hd-title">Your Bag</span>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot" id="cartFoot" style="display:none;">
+    <div class="cart-totals">
+      <div class="cart-tot-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+      <div class="cart-tot-row"><span>Shipping</span><span>Free above ₹999</span></div>
+      <div class="cart-tot-row grand"><span>Total</span><span id="cartTotal">₹0</span></div>
+    </div>
+    <button class="cart-checkout-btn" onclick="openCheckout()">Proceed to Checkout →</button>
+    <button class="cart-continue-btn" onclick="closeCart()">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- ═══ PRODUCT MODAL ═══ -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal">
+    <div class="modal-img-side">
+      <img class="modal-img-main" id="modalImg" src="" alt="">
+      <div class="modal-img-ph" id="modalImgPh" style="display:none;"><span style="font-family:var(--M);font-size:10px;color:var(--cream);opacity:.5;">No image</span></div>
+    </div>
+    <div class="modal-body">
+      <div>
+        <div class="modal-tag" id="modalTag"></div>
+        <div class="modal-name" id="modalName"></div>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="modal-desc" id="modalDesc"></div>
+        <ul class="modal-bullets" id="modalBullets"></ul>
+        <div class="size-label">Select Size</div>
+        <div class="size-row" id="sizeRow"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn-add-cart" onclick="addToCartFromModal()">Add to Bag</button>
+        <button class="btn-add-wl" onclick="addToWishlistFromModal()">♡ Save to Wishlist</button>
+      </div>
+    </div>
+    <button class="modal-close" onclick="closeModal()">✕</button>
+  </div>
+</div>
+
+<!-- ═══ CHECKOUT PAGE ═══ -->
+<div class="checkout-page" id="checkoutPage">
+  <div class="checkout-inner">
+    <div class="checkout-hd">
+      <h2 class="checkout-hd-title">Checkout</h2>
+      <button class="co-close" onclick="closeCheckout()">← Back to Bag</button>
+    </div>
+    <div class="checkout-grid">
+      <div>
+        <div class="co-section">
+          <div class="co-section-title">Delivery Details</div>
+          <div class="co-row">
+            <div><input class="co-input" id="chkFirstName" placeholder="First Name *" type="text"><div class="f-err" id="errFN">Required</div></div>
+            <div><input class="co-input" id="chkLastName" placeholder="Last Name *" type="text"><div class="f-err" id="errLN">Required</div></div>
+          </div>
+          <input class="co-input" id="chkEmail" placeholder="Email Address *" type="email"><div class="f-err" id="errEmail">Enter valid email</div>
+          <input class="co-input" id="chkPhone" placeholder="Phone Number * (10 digits)" type="tel"><div class="f-err" id="errPhone">Enter 10-digit number</div>
+          <input class="co-input" id="chkAddress" placeholder="Address *" type="text"><div class="f-err" id="errAddr">Required</div>
+          <div class="co-row">
+            <div><input class="co-input" id="chkCity" placeholder="City *" type="text"><div class="f-err" id="errCity">Required</div></div>
+            <div><input class="co-input" id="chkPin" placeholder="Pincode * (6 digits)" type="text"><div class="f-err" id="errPin">Enter 6-digit pincode</div></div>
+          </div>
+          <input class="co-input" id="chkState" placeholder="State *" type="text"><div class="f-err" id="errState">Required</div>
+        </div>
+        <div class="co-section">
+          <div class="co-section-title">Payment Method</div>
+          <div class="f-err" id="errPay" style="margin-bottom:10px;">Please select a payment method</div>
+          <div class="pm-row">
+            <button class="pm-opt" onclick="selectPayment(this,'upi')"><span class="pm-opt-icon">📱</span> UPI</button>
+            <button class="pm-opt" onclick="selectPayment(this,'card')"><span class="pm-opt-icon">💳</span> Card</button>
+            <button class="pm-opt" onclick="selectPayment(this,'cod')"><span class="pm-opt-icon">📦</span> Cash on Delivery</button>
+          </div>
+          <div class="pm-detail" id="pmUpi">
+            <input class="co-input" id="upiId" placeholder="Enter UPI ID (e.g. name@upi)" type="text" style="margin-bottom:0;">
+            <div class="f-err" id="errUpi">Enter a valid UPI ID</div>
+          </div>
+          <div class="pm-detail" id="pmCard">
+            <input class="co-input" id="cardNum" placeholder="Card Number (16 digits)" type="text" maxlength="19" oninput="formatCard(this)" style="margin-bottom:10px;">
+            <div class="co-row">
+              <input class="co-input" id="cardExp" placeholder="MM/YY" type="text" maxlength="5" oninput="formatExpiry(this)" style="margin-bottom:10px;">
+              <input class="co-input" id="cardCvv" placeholder="CVV" type="password" maxlength="3" style="margin-bottom:10px;">
+            </div>
+            <div class="f-err" id="errCard">Enter valid card details</div>
+          </div>
+        </div>
+        <button class="place-order-btn" onclick="placeOrder()">Place Order →</button>
+      </div>
+      <div class="co-summary">
+        <div class="co-sum-title">Order Summary</div>
+        <div id="coItems"></div>
+        <div class="co-tot-row"><span>Subtotal</span><span id="coSubtotal">₹0</span></div>
+        <div class="co-tot-row"><span>Shipping</span><span>Free</span></div>
+        <div class="co-tot-row grand"><span>Total</span><span id="coTotal">₹0</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ORDER CONFIRMATION ═══ -->
+<div class="order-confirm" id="orderConfirm">
+  <div class="confirm-inner">
+    <div class="confirm-check">✓</div>
+    <h2 class="confirm-title">Order Confirmed</h2>
+    <p class="confirm-sub">Your order is placed. We'll pack it with care and ship it out shortly.</p>
+    <div class="confirm-oid" id="confirmOid">RW0000</div>
+    <div class="confirm-items" id="confirmItems"></div>
+    <div class="confirm-email" id="confirmEmail"></div>
+    <button class="btn-dark" onclick="closeConfirm();window.scrollTo({top:0,behavior:'smooth'});">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- ═══ TRACKING PAGE ═══ -->
+<div class="tracking-page" id="trackingPage">
+  <div class="tracking-inner">
+    <button class="page-close-btn" onclick="closeTracking()">← Back</button>
+    <h2 class="tracking-title">Track Your Order</h2>
+    <p class="tracking-sub">Enter your order ID to check delivery status.</p>
+    <div class="tracking-row">
+      <input class="tracking-inp" id="trackInp" placeholder="Order ID (e.g. RW4821)" type="text">
+      <button class="tracking-submit" onclick="trackOrder()">Track →</button>
+    </div>
+    <div id="trackResult" style="display:none;">
+      <div class="tracking-card">
+        <div class="tracking-oid" id="trackOid"></div>
+        <div class="tracking-status">In Transit</div>
+        <div id="trackSummary" style="font-size:13px;color:var(--muted);margin-bottom:20px;line-height:1.6;"></div>
+        <div class="tracking-steps">
+          <div class="t-step done"><div class="t-dot"></div><div class="t-line"></div><div><div class="t-label">Order Placed</div><div class="t-date" id="tDate1"></div></div></div>
+          <div class="t-step done"><div class="t-dot"></div><div class="t-line"></div><div><div class="t-label">Payment Confirmed</div><div class="t-date" id="tDate2"></div></div></div>
+          <div class="t-step cur"><div class="t-dot"></div><div class="t-line"></div><div><div class="t-label">Packed &amp; Dispatched</div><div class="t-date">Processing at warehouse</div></div></div>
+          <div class="t-step pend"><div class="t-dot"></div><div class="t-line"></div><div><div class="t-label">Out for Delivery</div><div class="t-date">Expected in 3–5 days</div></div></div>
+          <div class="t-step pend"><div class="t-dot"></div><div><div class="t-label">Delivered</div><div class="t-date">—</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div id="trackNotFound" style="display:none;padding:36px;text-align:center;background:var(--card);border:1px solid var(--border);">
+      <div style="font-size:16px;font-weight:500;margin-bottom:6px;">Order Not Found</div>
+      <div style="font-size:13px;color:var(--muted);">Check your ID and try again. Format: RW followed by 4 digits.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ WISHLIST PAGE ═══ -->
+<div class="wishlist-page" id="wishlistPage">
+  <div class="wishlist-inner">
+    <button class="page-close-btn" onclick="closeWishlistPage()">← Back</button>
+    <h2 class="page-title">Wishlist</h2>
+    <p class="page-sub">Pieces you've saved for later.</p>
+    <div class="wishlist-grid" id="wishlistGrid"></div>
+    <div id="wishlistEmpty" style="display:none;text-align:center;padding:64px 20px;">
+      <div style="font-size:32px;opacity:.15;margin-bottom:14px;">♡</div>
+      <div style="font-family:var(--F);font-size:26px;font-weight:800;text-transform:uppercase;margin-bottom:6px;">Nothing saved yet</div>
+      <div style="font-size:13px;color:var(--muted);">Browse the collection and tap ♡ to save pieces.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SIGN IN MODAL ═══ -->
+<div class="signin-overlay" id="signInModal">
+  <div class="signin-modal">
+    <button class="modal-close" onclick="closeSignIn()" style="position:absolute;top:18px;right:18px;">✕</button>
+    <div class="signin-title">Sign In</div>
+    <div class="signin-sub">Access your orders, wishlist, and account. Sign in to continue.</div>
+    <input class="si-input" id="siEmail" placeholder="Email Address" type="email">
+    <input class="si-input" id="siPass" placeholder="Password" type="password">
+    <button class="si-btn" onclick="doSignIn()">Sign In →</button>
+    <div class="si-note">New here? Just enter your email and a password — your account will be created automatically.</div>
+  </div>
+</div>
+
+<!-- ═══ BLOG PAGE ═══ -->
+<div class="blog-page" id="blogPage">
+  <div class="blog-inner">
+    <button class="page-close-btn" onclick="closeBlog()">← Journal</button>
+    <div class="blog-page-tag" id="bpTag"></div>
+    <h1 class="blog-page-title" id="bpTitle"></h1>
+    <div class="blog-page-date" id="bpDate"></div>
+    <div class="blog-hero-img"><img id="bpHeroImg" src="" alt=""></div>
+    <div class="blog-body" id="bpBody"></div>
+  </div>
+</div>
+
+<!-- ═══ POLICY PAGES ═══ -->
+<div class="policy-page" id="policyShipping"><div class="policy-inner">
+  <button class="page-close-btn" onclick="closePolicy('shipping')">← Back</button>
+  <h2 class="policy-title">Shipping &amp; Delivery</h2>
+  <div class="policy-body">
+    <h3>Delivery Timelines</h3><p>Standard delivery: 4–7 business days across India. Express (2–3 days) available for most pin codes.</p>
+    <h3>Shipping Charges</h3><p>Free shipping on orders above ₹999. A flat ₹79 applies below that.</p>
+    <h3>Order Processing</h3><p>Orders are processed within 1–2 business days. You'll get a tracking ID via email once dispatched.</p>
+    <h3>Partners</h3><p>We ship via Delhivery, BlueDart, and XpressBees.</p>
+  </div>
+</div></div>
+<div class="policy-page" id="policyReturns"><div class="policy-inner">
+  <button class="page-close-btn" onclick="closePolicy('returns')">← Back</button>
+  <h2 class="policy-title">Returns &amp; Exchanges</h2>
+  <div class="policy-body">
+    <h3>Return Window</h3><p>7-day returns from delivery date. Items must be unworn, unwashed, with original tags attached.</p>
+    <h3>How to Return</h3><p>Email <a href="mailto:hello@reweave.in">hello@reweave.in</a> with your order ID and reason. We'll arrange a pickup within 48 hours.</p>
+    <h3>Refunds</h3><p>Processed within 5–7 business days to original payment method. Store credit issued within 24 hours.</p>
+    <h3>Exchanges</h3><p>Size exchanges are free. Subject to stock availability.</p>
+  </div>
+</div></div>
+<div class="policy-page" id="policyPrivacy"><div class="policy-inner">
+  <button class="page-close-btn" onclick="closePolicy('privacy')">← Back</button>
+  <h2 class="policy-title">Privacy Policy</h2>
+  <div class="policy-body">
+    <h3>Data We Collect</h3><p>Name, email, delivery address, payment method (not card details), and browsing preferences.</p>
+    <h3>How We Use It</h3><p>To process orders, send transactional emails, and improve the experience. We do not sell your data.</p>
+    <h3>Cookies</h3><p>We use essential and analytical cookies. You can opt out at any time via the cookie banner.</p>
+    <h3>Contact</h3><p>For data requests, email <a href="mailto:hello@reweave.in">hello@reweave.in</a>.</p>
+  </div>
+</div></div>
+<div class="policy-page" id="policyTerms"><div class="policy-inner">
+  <button class="page-close-btn" onclick="closePolicy('terms')">← Back</button>
+  <h2 class="policy-title">Terms of Use</h2>
+  <div class="policy-body">
+    <h3>Use of Site</h3><p>By using this site you agree to these terms. Content is for personal, non-commercial use only.</p>
+    <h3>Orders</h3><p>Prices are in INR and inclusive of GST. We reserve the right to cancel orders in case of pricing errors.</p>
+    <h3>Intellectual Property</h3><p>All designs, images, and copy are owned by REWEAVE. Do not reproduce without permission.</p>
+    <h3>Jurisdiction</h3><p>Disputes are governed by the laws of Maharashtra, India.</p>
+  </div>
+</div></div>
+<div class="policy-page" id="policyCookie"><div class="policy-inner">
+  <button class="page-close-btn" onclick="closePolicy('cookie')">← Back</button>
+  <h2 class="policy-title">Cookie Policy</h2>
+  <div class="policy-body">
+    <h3>What Are Cookies</h3><p>Small files stored in your browser that help us remember your preferences and analyze traffic.</p>
+    <h3>Types We Use</h3><p>Essential (for cart and session), analytical (for traffic insights), and preference (for your settings).</p>
+    <h3>Your Control</h3><p>You can decline cookies via our banner or clear them in browser settings at any time.</p>
+  </div>
+</div></div>
+
+<script>
+// ═══ PRODUCTS DATA ═══
+const PRODUCTS = [
+  {id:1,name:"Black Hole Graphic Black T-Shirt",type:"tshirts",category:"men",price:899,badge:"Best Seller",
+   vibe:"Effortless in theory. Considered in practice.",
+   desc:"Heavyweight oversized tee in washed slate, cut from ring-spun rPET recycled fabric + viscose blend. Dropped shoulders, ribbed collar, minimal chest placement print.",
+   bullets:["Relaxed oversized fit","Ring-spun rPET recycled fabric + viscose blend","Minimal chest print","Washed for lived-in softness","Made in India"],
+   img:"tshirts/tee1.jpg"},
+  {id:2,name:"Wide Leg Black Trackpants",type:"trackpants",category:"women",price:1299,badge:"Best Seller",
+   vibe:"The shape of doing nothing, perfectly.",
+   desc:"Tapered trackpants in heavyweight rPET French terry recycled fabric + viscose blend. Tonal embroidery, deep side pockets, elasticated waistband with natural drawcord.",
+   bullets:["Tapered relaxed fit","rPET French terry recycled fabric + viscose blend","Tonal REWEAVE embroidery","Deep side + back pockets","Made in India"],
+   img:"trackpants/trackpant1.jpg"},
+  {id:3,name:"lack Floral Typography T-Shirt",type:"tshirts",category:"men",price:899,badge:"New",
+   vibe:"Clean lines. No second guessing.",
+   desc:"Boxy medium-weight tee in natural off-white, from rPET recycled fabric + viscose blend. Subtle arc seam detail, raw hem finish, garment-washed.",
+   bullets:["Boxy relaxed fit","rPET recycled fabric + viscose blend","Arc seam detail","Raw hem finish","Made in India"],
+   img:"tshirts/tee2.jpg"},
+  {id:4,name:"Baggy Wide Leg Gray Trackpants",type:"trackpants",category:"women",price:1299,badge:"",
+   vibe:"Built to move. Designed to stay.",
+   desc:"Wide-leg trackpants in sage green, from rPET recycled fabric + viscose blend. High-rise waist, tonal cord, minimal back pocket detail.",
+   bullets:["Wide-leg high-rise fit","rPET recycled fabric + viscose blend","Contrast natural drawcord","Back pocket with clean finish","Made in India"],
+   img:"trackpants/trackpant2.jpg"},
+  {id:5,name:"Black Butterfly T-Shirt",type:"tshirts",category:"men",price:899,badge:"",
+   vibe:"The kind of t-shirt that doesn't need explaining.",
+   desc:"Heavyweight oversized tee in warm sand, cut from 240gsm rPET recycled fabric + viscose blend. Dropped seams, ribbed hem, tonal back graphic.",
+   bullets:["Oversized drop-shoulder fit","240gsm rPET recycled fabric + viscose blend","Tonal back graphic","Ribbed hem","Made in India"],
+   img:"tshirts/tee3.jpg"},
+  {id:6,name:"Royal Blue Trackpants",type:"trackpants",category:"men",price:1299,badge:"New",
+   vibe:"Relaxed enough to mean it.",
+   desc:"Fluid wide-leg trackpants in ivory, from rPET French terry recycled fabric + viscose blend. Natural drawcord, deep side pockets, clean minimal construction.",
+   bullets:["Fluid wide-leg silhouette","rPET French terry recycled fabric + viscose blend","Contrast natural drawcord","Deep side pockets","Made in India"],
+   img:"trackpants/trackpant3.jpg"},
+  {id:7,name:"Pastel Sea Life T-Shirt",type:"tshirts",category:"women",price:899,badge:"",
+   vibe:"The layer everything else works around.",
+   desc:"Clean oversized foundation tee in lightweight rPET recycled fabric + viscose blend. Medium weight, minimal back print — the piece you never skip.",
+   bullets:["Slim oversized fit","rPET recycled fabric + viscose blend","Minimal back print","Year-round medium weight","Made in India"],
+   img:"tshirts/tee4.jpg"},
+  {id:8,name:"Pink Monster Graphic T-Shirt",type:"tshirts",category:"women",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee5.jpg"},
+   {id:9,name:"Jellyfish and Seahorse Vintage Washed Lavender T-Shirt",type:"tshirts",category:"men",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee6.jpg"},
+   {id:10,name:"japanese Octopus Graphic T-Shirt",type:"tshirts",category:"men",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee7.jpg"},
+   {id:11,name:"Beige Orange Graphic T-Shirt",type:"tshirts",category:"women",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee8.jpg"},
+   {id:12,name:"Jellyfish and Seahorse Vintage Washed Blue T-Shirt",type:"tshirts",category:"men",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee9.jpg"},
+   {id:13,name:"JBeige Strawberry Graphic T-Shirt",type:"tshirts",category:"women",price:899,badge:"",
+   vibe:"Subtle from a distance. Interesting up close.",
+   desc:"Heavyweight boxy tee in garment-dyed sage, cut from ring-spun rPET recycled fabric + viscose blend. Tonal abstract print — quiet confidence on repeat.",
+   bullets:["Relaxed boxy oversized fit","Ring-spun rPET recycled fabric + viscose blend","Tonal abstract print detail","Garment-dyed sage finish","Made in India"],
+   img:"tshirts/tee10.jpg"},
+  {id:14,name:"Dark Blue Slit Trackpants",type:"trackpants",category:"men",price:1299,badge:"New",
+   vibe:"Relaxed enough to mean it.",
+   desc:"Fluid wide-leg trackpants in ivory, from rPET French terry recycled fabric + viscose blend. Natural drawcord, deep side pockets, clean minimal construction.",
+   bullets:["Fluid wide-leg silhouette","rPET French terry recycled fabric + viscose blend","Contrast natural drawcord","Deep side pockets","Made in India"],
+   img:"trackpants/trackpant4.jpg"},
+  {id:15,name:"Baagy Wide Leg Black Red Trackpants",type:"trackpants",category:"women",price:1299,badge:"New",
+   vibe:"Relaxed enough to mean it.",
+   desc:"Fluid wide-leg trackpants in ivory, from rPET French terry recycled fabric + viscose blend. Natural drawcord, deep side pockets, clean minimal construction.",
+   bullets:["Fluid wide-leg silhouette","rPET French terry recycled fabric + viscose blend","Contrast natural drawcord","Deep side pockets","Made in India"],
+   img:"trackpants/trackpant5.jpg"},
+   {id:16,name:"Contrast Piping Drawstring Beige Trackpants",type:"trackpants",category:"women",price:1299,badge:"New",
+   vibe:"Relaxed enough to mean it.",
+   desc:"Fluid wide-leg trackpants in ivory, from rPET French terry recycled fabric + viscose blend. Natural drawcord, deep side pockets, clean minimal construction.",
+   bullets:["Fluid wide-leg silhouette","rPET French terry recycled fabric + viscose blend","Contrast natural drawcord","Deep side pockets","Made in India"],
+   img:"trackpants/trackpant6.jpg"},
+   {id:17,name:"Deep Red Wide Leg Trackpants",type:"trackpants",category:"women",price:1299,badge:"New",
+   vibe:"Relaxed enough to mean it.",
+   desc:"Fluid wide-leg trackpants in ivory, from rPET French terry recycled fabric + viscose blend. Natural drawcord, deep side pockets, clean minimal construction.",
+   bullets:["Fluid wide-leg silhouette","rPET French terry recycled fabric + viscose blend","Contrast natural drawcord","Deep side pockets","Made in India"],
+   img:"trackpants/trackpant7.jpg"},
+];
+
+let cart = [];
+let wishlist = [];
+let currentProduct = null;
+let selectedSize = null;
+let selectedPayment = null;
+let loggedInUser = null;
+let builderSelected = {top:null, bottom:null};
+let currentFilter = 'all';
+
+// ═══ INIT ═══
+function init() {
+  try { const sc = localStorage.getItem('rw2_cart'); cart = sc ? JSON.parse(sc) : []; } catch(e){cart=[];}
+  try { const sw = localStorage.getItem('rw2_wl'); wishlist = sw ? JSON.parse(sw) : []; } catch(e){wishlist=[];}
+  try { const su = localStorage.getItem('rw2_user'); loggedInUser = su || null; } catch(e){}
+  updateNavUser();
+  updateCartUI();
+  updateWishlistCount();
+  renderProducts('all');
+  renderBuilderOptions();
+  if (!localStorage.getItem('rw2_cookies')) {
+    setTimeout(() => { const cb = document.getElementById('cookieBanner'); cb.style.display='flex'; requestAnimationFrame(() => cb.classList.add('show')); }, 2200);
+  }
+}
+
+function saveCart() { try{localStorage.setItem('rw2_cart',JSON.stringify(cart));}catch(e){} }
+function saveWishlist() { try{localStorage.setItem('rw2_wl',JSON.stringify(wishlist));}catch(e){} }
+
+// ═══ HELPERS ═══
+function smoothTo(id) { const el=document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); }
+function getTypeLabel(t) { return t==='trackpants'?'Trackpants':'T-Shirt'; }
+function getCatLabel(c) { return c==='men'?'Men':'Women'; }
+
+// ═══ TOAST ═══
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2000);
+}
+
+// ═══ COOKIE ═══
+function acceptCookies() {
+  localStorage.setItem('rw2_cookies','1');
+  const cb = document.getElementById('cookieBanner');
+  cb.classList.remove('show');
+  setTimeout(()=>{cb.style.display='none';},400);
+}
+function declineCookies() {
+  const cb = document.getElementById('cookieBanner');
+  cb.classList.remove('show');
+  setTimeout(()=>{cb.style.display='none';},400);
+}
+
+// ═══ RENDER PRODUCTS ═══
+function renderProducts(filter, subfilter) {
+  currentFilter = filter || 'all';
+  subfilter = subfilter || currentSubfilter || 'all';
+
+  let filtered;
+  if (currentFilter === 'all') {
+    filtered = PRODUCTS;
+  } else if (currentFilter === 'men' || currentFilter === 'women') {
+    filtered = PRODUCTS.filter(p => p.category === currentFilter);
+  } else {
+    // type filter (tshirts / trackpants) — apply subfilter for gender
+    filtered = PRODUCTS.filter(p => p.type === currentFilter);
+    if (subfilter !== 'all') {
+      filtered = filtered.filter(p => p.category === subfilter);
+    }
+  }
+
+  const bsSection = document.getElementById('bestSellersSection');
+  const bsTrack = document.getElementById('bestSellersTrack');
+  const allGrid = document.getElementById('allProductsGrid');
+  const allLabel = document.getElementById('allProductsLabel');
+
+  const bestSellers = filtered.filter(p => p.badge === 'Best Seller');
+
+  if (!filtered.length) {
+    bsSection.style.display = 'none';
+    allGrid.innerHTML = '<div style="padding:48px 0;color:var(--muted);font-size:13px;letter-spacing:2px;text-transform:uppercase;grid-column:1/-1;">No products found.</div>';
+    allLabel.textContent = 'All Pieces';
+    return;
+  }
+
+  if (bestSellers.length) {
+    bsSection.style.display = 'block';
+    bsTrack.innerHTML = bestSellers.map(p => buildCard(p)).join('');
+  } else {
+    bsSection.style.display = 'none';
+  }
+
+  const labelMap = {
+    all: 'All Pieces',
+    men: "Men's Collection",
+    women: "Women's Collection",
+    tshirts: subfilter === 'men' ? "Men's T-Shirts" : subfilter === 'women' ? "Women's T-Shirts" : 'T-Shirts',
+    trackpants: subfilter === 'men' ? "Men's Trackpants" : subfilter === 'women' ? "Women's Trackpants" : 'Trackpants',
+  };
+  allLabel.textContent = labelMap[currentFilter] || 'All Pieces';
+  allGrid.innerHTML = filtered.map(p => buildCard(p)).join('');
+}
+function buildCard(p) {
+  const inWl = wishlist.includes(p.id);
+  return `<div class="pcard" onclick="openProduct(${p.id})">
+    <div class="pcard-img">
+      <img src="${p.img}" alt="${p.name} — ${p.type==='tshirts'?'oversized rPET recycled fabric tee streetwear India':'sustainable trackpants rPET eco-friendly streetwear India'}" loading="lazy">
+      ${p.badge?`<div class="pcard-badge">${p.badge}</div>`:''}
+      <div class="pcard-overlay">
+        <div class="pcard-overlay-btns">
+          <button class="pcard-qv" onclick="event.stopPropagation();openProduct(${p.id})">Quick View</button>
+          <button class="pcard-wl ${inWl?'on':''}" onclick="event.stopPropagation();toggleWishlist(${p.id})" id="wlBtn-${p.id}">${inWl?'♥':'♡'}</button>
+        </div>
+      </div>
+    </div>
+    <div class="pcard-info">
+      <div class="pcard-name">${p.name}</div>
+      ${p.vibe?`<div class="pcard-vibe">${p.vibe}</div>`:''}
+      <div class="pcard-meta">
+        <div class="pcard-price">₹${p.price.toLocaleString()}</div>
+        <div class="pcard-type">${getTypeLabel(p.type)}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+let currentSubfilter = 'all';
+
+function filterProducts(filter, btn) {
+  if (btn) {
+    document.querySelectorAll('.ftab').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+  }
+  currentFilter = filter;
+  currentSubfilter = 'all';
+
+  const subRow = document.getElementById('subfilterRow');
+  const typeFilters = ['tshirts', 'trackpants'];
+
+  if (typeFilters.includes(filter)) {
+    subRow.style.display = 'flex';
+    subRow.querySelectorAll('.subfab').forEach(b => b.classList.remove('on'));
+    subRow.querySelectorAll('.subfab')[0].classList.add('on');
+  } else {
+    subRow.style.display = 'none';
+  }
+
+  renderProducts(filter, 'all');
+}
+
+function applySubfilter(sub, btn) {
+  document.querySelectorAll('.subfab').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  currentSubfilter = sub;
+  renderProducts(currentFilter, sub);
+}
+
+// ═══ PRODUCT MODAL ═══
+function openProduct(id) {
+  currentProduct = PRODUCTS.find(p=>p.id===id);
+  if (!currentProduct) return;
+  selectedSize = null;
+  const p = currentProduct;
+  document.getElementById('modalTag').textContent = `${getTypeLabel(p.type)} · ${getCatLabel(p.category)}`;
+  document.getElementById('modalName').textContent = p.name;
+  document.getElementById('modalPrice').textContent = '₹'+p.price.toLocaleString();
+  document.getElementById('modalDesc').textContent = p.desc;
+  document.getElementById('modalBullets').innerHTML = p.bullets.map(b=>`<li>${b}</li>`).join('');
+  const imgEl = document.getElementById('modalImg');
+  const phEl = document.getElementById('modalImgPh');
+  if (p.img) { imgEl.src=p.img; imgEl.alt=p.name+' sustainable streetwear India rPET fabric'; imgEl.style.display='block'; phEl.style.display='none'; }
+  else { imgEl.style.display='none'; phEl.style.display='flex'; }
+  const sizes = p.type==='tshirts'?['XS','S','M','L','XL','XXL']:['XS','S','M','L','XL'];
+  document.getElementById('sizeRow').innerHTML = sizes.map(s=>`<button class="size-btn" onclick="selectSize(this,'${s}')">${s}</button>`).join('');
+  document.getElementById('productModal').classList.add('open');
+}
+function selectSize(btn,size) {
+  document.querySelectorAll('.size-btn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  selectedSize=size;
+}
+function closeModal() { document.getElementById('productModal').classList.remove('open'); }
+function addToCartFromModal() {
+  if (!selectedSize) { showToast('Select a size first'); return; }
+  if (!loggedInUser) { closeModal(); openSignIn(true); return; }
+  addToCart(currentProduct, selectedSize);
+  closeModal();
+}
+function addToWishlistFromModal() {
+  if (currentProduct) { toggleWishlist(currentProduct.id); closeModal(); }
+}
+
+// ═══ CART ═══
+function addToCart(p, size) {
+  const ex = cart.find(i=>i.id===p.id&&i.size===size);
+  if (ex) ex.qty++;
+  else cart.push({...p,size,qty:1});
+  saveCart(); updateCartUI(); showToast('Added to bag ✓'); openCart();
+}
+function updateCartUI() {
+  const count = cart.reduce((a,i)=>a+i.qty,0);
+  document.getElementById('cartCount').textContent = count;
+  const body = document.getElementById('cartBody');
+  const foot = document.getElementById('cartFoot');
+  if (!cart.length) {
+    body.innerHTML=`<div class="cart-empty-state"><div class="cart-empty-icon">◻</div><div class="cart-empty-text">Your bag is empty</div><div class="cart-empty-sub">Add something worth wearing.</div></div>`;
+    foot.style.display='none'; return;
+  }
+  body.innerHTML = cart.map((item,idx)=>`
+    <div class="cart-item">
+      <img class="cart-item-img" src="${item.img||''}" alt="${item.name}" onerror="this.style.display='none'">
+      <div>
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-sub">${getTypeLabel(item.type)} · ${item.size}</div>
+        <div class="cart-qty-row">
+          <button class="qty-btn" onclick="changeQty(${idx},-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${idx},1)">+</button>
+        </div>
+        <div class="cart-item-price">₹${(item.price*item.qty).toLocaleString()}</div>
+      </div>
+      <button class="cart-item-rm" onclick="removeFromCart(${idx})">✕</button>
+    </div>`).join('');
+  const sub = cart.reduce((a,i)=>a+i.price*i.qty,0);
+  document.getElementById('cartSubtotal').textContent='₹'+sub.toLocaleString();
+  document.getElementById('cartTotal').textContent='₹'+sub.toLocaleString();
+  foot.style.display='block';
+}
+function changeQty(idx,d) { cart[idx].qty+=d; if(cart[idx].qty<=0) cart.splice(idx,1); saveCart(); updateCartUI(); }
+function removeFromCart(idx) { cart.splice(idx,1); saveCart(); updateCartUI(); }
+function openCart() { document.getElementById('cartSidebar').classList.add('open'); document.getElementById('cartOverlay').classList.add('open'); }
+function closeCart() { document.getElementById('cartSidebar').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('open'); }
+
+// ═══ WISHLIST ═══
+function toggleWishlist(id) {
+  const idx = wishlist.indexOf(id);
+  if (idx===-1) { wishlist.push(id); showToast('Saved to wishlist ♡'); }
+  else { wishlist.splice(idx,1); showToast('Removed from wishlist'); }
+  saveWishlist(); updateWishlistCount(); renderProducts(currentFilter);
+  const btn = document.getElementById('wlBtn-'+id);
+  if (btn) { btn.textContent = wishlist.includes(id)?'♥':'♡'; btn.classList.toggle('on',wishlist.includes(id)); }
+}
+function updateWishlistCount() {
+  const el = document.getElementById('wlCount');
+  if (wishlist.length>0) { el.textContent=' ('+wishlist.length+')'; el.style.display='inline'; }
+  else el.style.display='none';
+}
+function openWishlistPage() {
+  const grid=document.getElementById('wishlistGrid');
+  const empty=document.getElementById('wishlistEmpty');
+  const saved=PRODUCTS.filter(p=>wishlist.includes(p.id));
+  if (!saved.length) { grid.innerHTML=''; empty.style.display='block'; }
+  else {
+    empty.style.display='none';
+    grid.innerHTML=saved.map(p=>`
+      <div class="wcard">
+        <div class="wcard-img"><img src="${p.img}" alt="${p.name}"></div>
+        <div class="wcard-body">
+          <div class="wcard-name">${p.name}</div>
+          <div class="wcard-price">₹${p.price.toLocaleString()}</div>
+          <div class="wcard-actions">
+            <button class="wcard-add" onclick="openProduct(${p.id});closeWishlistPage()">Add to Bag</button>
+            <button class="wcard-rm" onclick="removeFromWishlist(${p.id})">✕</button>
+          </div>
+        </div>
+      </div>`).join('');
+  }
+  document.getElementById('wishlistPage').classList.add('open');
+}
+function removeFromWishlist(id) { const i=wishlist.indexOf(id); if(i!==-1){wishlist.splice(i,1);saveWishlist();updateWishlistCount();openWishlistPage();} }
+function closeWishlistPage() { document.getElementById('wishlistPage').classList.remove('open'); }
+
+// ═══ BUILDER ═══
+function renderBuilderOptions() {
+  const tops=PRODUCTS.filter(p=>p.type==='tshirts');
+  const bottoms=PRODUCTS.filter(p=>p.type==='trackpants');
+  document.getElementById('bTops').innerHTML=tops.map(p=>`
+    <div class="b-opt ${builderSelected.top?.id===p.id?'sel':''}" onclick="selectBuilder('top',${p.id},this)">
+      <img class="b-opt-img" src="${p.img}" alt="${p.name}">
+      <div><div class="b-opt-name">${p.name}</div><div class="b-opt-price">₹${p.price.toLocaleString()}</div></div>
+    </div>`).join('');
+  document.getElementById('bBottoms').innerHTML=bottoms.map(p=>`
+    <div class="b-opt ${builderSelected.bottom?.id===p.id?'sel':''}" onclick="selectBuilder('bottom',${p.id},this)">
+      <img class="b-opt-img" src="${p.img}" alt="${p.name}">
+      <div><div class="b-opt-name">${p.name}</div><div class="b-opt-price">₹${p.price.toLocaleString()}</div></div>
+    </div>`).join('');
+}
+function selectBuilder(type,id,el) {
+  el.parentElement.querySelectorAll('.b-opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  builderSelected[type]=PRODUCTS.find(p=>p.id===id);
+  updateBuilderPreview();
+}
+function updateBuilderPreview() {
+  const {top,bottom}=builderSelected;
+  const preview=document.getElementById('bPreview');
+  const addBtn=document.getElementById('bAddBtn');
+  if (!top&&!bottom) return;
+  let html='<div class="b-outfit">';
+  if(top) html+=`<div class="b-piece"><div class="b-piece-label">Top</div><img src="${top.img}" alt="${top.name}"><div class="b-piece-name">${top.name}</div></div>`;
+  if(top&&bottom) html+=`<div class="b-divider"></div>`;
+  if(bottom) html+=`<div class="b-piece"><div class="b-piece-label">Bottom</div><img src="${bottom.img}" alt="${bottom.name}"><div class="b-piece-name">${bottom.name}</div></div>`;
+  if(top&&bottom){
+    html+=`<div class="b-total-label">This combo</div><div class="b-total">₹${(top.price+bottom.price).toLocaleString()}</div>`;
+  }
+  html+='</div>';
+  preview.innerHTML=html;
+  addBtn.style.display=(top&&bottom)?'block':'none';
+}
+function addBuilderToCart() {
+  const {top,bottom}=builderSelected;
+  if (!loggedInUser) { openSignIn(true); return; }
+  if(top) addToCart(top,'M');
+  if(bottom) addToCart(bottom,'M');
+  showToast('Both pieces added to bag ✓');
+}
+
+// ═══ SIGN IN ═══
+let pendingAction=null;
+function openSignIn(forCart=false) {
+  if(forCart) pendingAction='cart';
+  document.getElementById('signInModal').classList.add('open');
+}
+function closeSignIn() { document.getElementById('signInModal').classList.remove('open'); pendingAction=null; }
+function doSignIn() {
+  const email=document.getElementById('siEmail').value.trim();
+  const pass=document.getElementById('siPass').value;
+  if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('Enter a valid email');return;}
+  if(!pass){showToast('Enter your password');return;}
+  loggedInUser=email;
+  try{localStorage.setItem('rw2_user',email);}catch(e){}
+  closeSignIn(); updateNavUser();
+  showToast('Welcome, '+email.split('@')[0]+' ✓');
+  if(pendingAction==='cart'){openCart();}
+}
+function updateNavUser() {
+  const btn=document.getElementById('signInBtn');
+  if(loggedInUser){
+    btn.textContent='● '+loggedInUser.split('@')[0];
+    btn.style.color='var(--orange)';
+    btn.onclick=()=>{loggedInUser=null;try{localStorage.removeItem('rw2_user');}catch(e){}updateNavUser();showToast('Signed out');};
+  } else {
+    btn.textContent='Sign In';
+    btn.style.color='';
+    btn.onclick=openSignIn;
+  }
+}
+
+// ═══ CHECKOUT ═══
+function openCheckout() {
+  closeCart();
+  if(!cart.length){showToast('Your bag is empty');return;}
+  if(!loggedInUser){openSignIn(false);showToast('Sign in to checkout');return;}
+  const sub=cart.reduce((a,i)=>a+i.price*i.qty,0);
+  document.getElementById('coItems').innerHTML=cart.map(item=>`
+    <div class="co-item">
+      <img class="co-item-img" src="${item.img||''}" alt="${item.name}" onerror="this.style.display='none'">
+      <div style="flex:1;"><div class="co-item-name">${item.name}</div><div class="co-item-sub">${item.size} × ${item.qty}</div></div>
+      <div class="co-item-price">₹${(item.price*item.qty).toLocaleString()}</div>
+    </div>`).join('');
+  document.getElementById('coSubtotal').textContent='₹'+sub.toLocaleString();
+  document.getElementById('coTotal').textContent='₹'+sub.toLocaleString();
+  if(loggedInUser) document.getElementById('chkEmail').value=loggedInUser;
+  document.getElementById('checkoutPage').classList.add('open');
+  window.scrollTo(0,0);
+}
+function closeCheckout() { document.getElementById('checkoutPage').classList.remove('open'); }
+
+function selectPayment(el,type) {
+  document.querySelectorAll('.pm-opt').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');
+  selectedPayment=type;
+  document.querySelectorAll('.pm-detail').forEach(d=>d.classList.remove('show'));
+  if(type==='upi') document.getElementById('pmUpi').classList.add('show');
+  if(type==='card') document.getElementById('pmCard').classList.add('show');
+  document.getElementById('errPay').classList.remove('show');
+}
+function formatCard(el) {
+  let v=el.value.replace(/\D/g,'').substring(0,16);
+  el.value=v.replace(/(.{4})/g,'$1 ').trim();
+}
+function formatExpiry(el) {
+  let v=el.value.replace(/\D/g,'').substring(0,4);
+  if(v.length>=2) v=v.substring(0,2)+'/'+v.substring(2);
+  el.value=v;
+}
+
+function validateCheckout() {
+  let ok=true;
+  const req=[
+    {id:'chkFirstName',err:'errFN',fn:v=>v.length>0},
+    {id:'chkLastName',err:'errLN',fn:v=>v.length>0},
+    {id:'chkEmail',err:'errEmail',fn:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)},
+    {id:'chkPhone',err:'errPhone',fn:v=>/^\d{10}$/.test(v)},
+    {id:'chkAddress',err:'errAddr',fn:v=>v.length>0},
+    {id:'chkCity',err:'errCity',fn:v=>v.length>0},
+    {id:'chkPin',err:'errPin',fn:v=>/^\d{6}$/.test(v)},
+    {id:'chkState',err:'errState',fn:v=>v.length>0},
+  ];
+  req.forEach(f=>{
+    const el=document.getElementById(f.id);
+    const err=document.getElementById(f.err);
+    if(!f.fn(el.value.trim())){el.classList.add('err');err.classList.add('show');ok=false;}
+    else{el.classList.remove('err');err.classList.remove('show');}
+  });
+  if(!selectedPayment){document.getElementById('errPay').classList.add('show');ok=false;}
+  else document.getElementById('errPay').classList.remove('show');
+  if(selectedPayment==='upi'){
+    const uid=document.getElementById('upiId').value.trim();
+    if(!uid.includes('@')){document.getElementById('errUpi').classList.add('show');ok=false;}
+    else document.getElementById('errUpi').classList.remove('show');
+  }
+  if(selectedPayment==='card'){
+    const cn=document.getElementById('cardNum').value.replace(/\s/g,'');
+    const ex=document.getElementById('cardExp').value;
+    const cv=document.getElementById('cardCvv').value;
+    if(cn.length<16||!ex.includes('/')||cv.length<3){document.getElementById('errCard').classList.add('show');ok=false;}
+    else document.getElementById('errCard').classList.remove('show');
+  }
+  return ok;
+}
+function placeOrder() {
+  if(!validateCheckout()){showToast('Please fill all required fields');return;}
+  const orderId='RW'+(Math.floor(Math.random()*9000)+1000);
+  const email=document.getElementById('chkEmail').value.trim();
+  const total=cart.reduce((a,i)=>a+i.price*i.qty,0);
+  const order={id:orderId,products:cart.map(i=>({name:i.name,type:i.type,size:i.size,qty:i.qty,price:i.price})),total,email,date:new Date().toISOString(),payment:selectedPayment};
+  try{localStorage.setItem('rw2_lastOrder',JSON.stringify(order));}catch(e){}
+  closeCheckout();
+  showConfirmation(order);
+  cart=[]; saveCart(); updateCartUI(); selectedPayment=null;
+}
+function showConfirmation(order) {
+  document.getElementById('confirmOid').textContent=order.id;
+  document.getElementById('confirmEmail').textContent='Confirmation sent to '+order.email+' ✓';
+  const items=document.getElementById('confirmItems');
+  items.innerHTML=`<div class="confirm-items-title">Order Summary</div>`+
+    order.products.map(p=>`<div class="confirm-item-row"><span>${p.name} × ${p.qty} (${p.size})</span><span>₹${(p.price*p.qty).toLocaleString()}</span></div>`).join('')+
+    `<div class="confirm-item-row" style="font-weight:500;"><span>Total</span><span>₹${order.total.toLocaleString()}</span></div>`;
+  document.getElementById('orderConfirm').classList.add('open');
+  window.scrollTo(0,0);
+}
+function closeConfirm() { document.getElementById('orderConfirm').classList.remove('open'); }
+
+// ═══ TRACKING ═══
+function openTracking() {
+  try{const l=localStorage.getItem('rw2_lastOrder');if(l){const o=JSON.parse(l);document.getElementById('trackInp').value=o.id;}}catch(e){}
+  document.getElementById('trackResult').style.display='none';
+  document.getElementById('trackNotFound').style.display='none';
+  document.getElementById('trackingPage').classList.add('open');
+  window.scrollTo(0,0);
+}
+function closeTracking(){document.getElementById('trackingPage').classList.remove('open');}
+function trackOrder() {
+  const val=document.getElementById('trackInp').value.trim().toUpperCase();
+  if(!val){showToast('Enter an order ID');return;}
+  document.getElementById('trackResult').style.display='none';
+  document.getElementById('trackNotFound').style.display='none';
+  try{
+    const l=localStorage.getItem('rw2_lastOrder');
+    if(l){const o=JSON.parse(l);if(o.id===val){
+      const d=new Date(o.date);
+      const fmt=d.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})+' — '+d.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+      document.getElementById('trackOid').textContent='Order #'+o.id;
+      document.getElementById('tDate1').textContent=fmt;
+      document.getElementById('tDate2').textContent=fmt;
+      document.getElementById('trackSummary').textContent=o.products.map(p=>`${p.name} (${p.size}) × ${p.qty}`).join(', ')+' · ₹'+o.total.toLocaleString();
+      document.getElementById('trackResult').style.display='block';
+      return;
+    }}
+  }catch(e){}
+  document.getElementById('trackNotFound').style.display='block';
+}
+
+// ═══ BLOG ═══
+const BLOGS = [
+  {tag:'Sustainability',title:"Fast Fashion's Real Cost — And Why It's Still Growing",date:'March 2026',
+   img:'blog posts/blog1.jpg',
+   body:`<p><strong>Fast fashion produces more carbon emissions annually than international flights and shipping combined.</strong> Yet it keeps growing — accelerated by social media, trend cycles measured in days, and clothes treated as disposable.</p><p>The problem isn't just environmental. When a t-shirt costs ₹199, someone in that supply chain is absorbing a cost that shouldn't be borne. Garment workers, river ecosystems, and future generations all pay a price that doesn't show up on the tag.</p><p>India's fashion market is one of the fastest growing in the world. Which means the choices brands make right now — about materials, about production, about longevity — will shape what the country's wardrobe looks like for decades.</p><p>At REWEAVE, we're not trying to make you feel bad. We're trying to make the alternative feel just as easy to reach for — everyday pieces, done better. Not guilt. A different default.</p>`},
+  {tag:'Environment',title:'Plastic Waste & Fashion: How Recycling Actually Works',date:'February 2026',
+   img:'blog posts/blog2.jpg',
+   body:`<p><strong>Most people know recycling exists. Fewer know what actually happens after the bin.</strong> When a PET bottle is sorted and processed correctly, it becomes rPET fiber — the raw material for eco-friendly fabric.</p><p>That fiber is blended, spun, and woven. The result is material that's soft, breathable, and durable. Roughly 5 bottles go into a single REWEAVE tee — bottles that would otherwise persist in a landfill for centuries without degrading.</p><p>The process isn't simple. It requires proper collection infrastructure, industrial processing, and careful quality control. India's recycling industry is growing to meet this demand, and brands like ours exist to create the commercial pull that makes that infrastructure viable.</p><p>The process isn't perfect. But every piece is a signal in the right direction — and demand for recycled fabric only grows when more people wear it and talk about it.</p>`},
+  {tag:'Circular Fashion',title:'Reduce, Reuse, Recycle: What Circular Fashion Actually Means',date:'January 2026',
+   img:'blog posts/blog3.jpg',
+   body:`<p><strong>Circular fashion isn't a trend. It's a design philosophy.</strong> Instead of make → sell → discard, it keeps materials in use as long as possible, then recovers them at end of life.</p><p>In practice: designing for durability, using recyclable materials, building take-back systems. Fewer new resources, less waste, clothing that holds value longer. The difference between a piece that lasts two years and one that lasts ten is significant — not just environmentally, but in terms of cost per wear.</p><p>India has a long cultural history of repairing and repurposing textiles. The circular model isn't new here — what's new is building it into the design process from the start.</p><p>We use reclaimed material. We design pieces meant to last. We're building toward a take-back system. The loop isn't closed yet — but it's being drawn.</p>`},
+  {tag:'Industry',title:'The Rise of Sustainable D2C: Why Indian Brands Are Leading',date:'December 2025',
+   img:'blog posts/blog4.jpg',
+   body:`<p><strong>Indian D2C fashion is having a moment — and the most interesting part is who's leading it.</strong> A new generation of founders is building with supply chain transparency at the core, not as an afterthought.</p><p>India has textile depth, a young consumer base that questions brand narratives, and internet penetration that makes direct reach viable. D2C removes intermediaries and makes responsibility economically workable.</p><p>What's different isn't just what these brands make — it's how they talk about it. Less preaching, more showing. Less guilt, more craft. The consumer who chooses a responsible brand in 2026 isn't making a sacrifice — they're making an upgrade.</p><p>That's the direction we're building toward at REWEAVE. Not sustainable fashion as compromise, but sustainable fashion as the obvious choice.</p>`}
+];
+function openBlog(idx){
+  const b=BLOGS[idx];
+  document.getElementById('bpTag').textContent=b.tag;
+  document.getElementById('bpTitle').textContent=b.title;
+  document.getElementById('bpDate').textContent=b.date;
+  document.getElementById('bpHeroImg').src=b.img;
+  document.getElementById('bpHeroImg').alt=b.title+' — sustainable fashion India REWEAVE journal streetwear';
+  document.getElementById('bpBody').innerHTML=b.body;
+  document.getElementById('blogPage').classList.add('open');
+  window.scrollTo(0,0);
+}
+function closeBlog(){document.getElementById('blogPage').classList.remove('open');}
+
+// ═══ NEWSLETTER ═══
+function subscribeNewsletter(){
+  const el=document.getElementById('nlEmail');
+  if(!el.value||!el.value.includes('@')){showToast('Enter a valid email');return;}
+  showToast('You\'re in ✓');
+  el.value='';
+}
+
+// ═══ CONTACT ═══
+function submitContact(){
+  const n=document.getElementById('cfName').value.trim();
+  const e=document.getElementById('cfEmail').value.trim();
+  const m=document.getElementById('cfMsg').value.trim();
+  if(!n||!e||!m){showToast('Please fill all fields');return;}
+  document.getElementById('cfName').value='';
+  document.getElementById('cfEmail').value='';
+  document.getElementById('cfMsg').value='';
+  showToast('Message sent ✓');
+}
+
+// ═══ POLICY ═══
+function openPolicy(type){
+  const map={shipping:'policyShipping',returns:'policyReturns',privacy:'policyPrivacy',terms:'policyTerms',cookie:'policyCookie'};
+  const pid=map[type];
+  if(pid){document.getElementById(pid).classList.add('open');window.scrollTo(0,0);}
+}
+function closePolicy(type){
+  const map={shipping:'policyShipping',returns:'policyReturns',privacy:'policyPrivacy',terms:'policyTerms',cookie:'policyCookie'};
+  const pid=map[type];
+  if(pid) document.getElementById(pid).classList.remove('open');
+}
+
+// ═══ START ═══
+window.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
